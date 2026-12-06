@@ -98,39 +98,9 @@ contents. Not every surface reaches every app — see
 Large package by design: one install brings all of it, so expect noticeably
 more files on disk and a longer first sync than a single-purpose plugin.
 
-## Resident instructions
-
-After activation, a matching `applyTo` loads the short resident guardrail, not
-the whole execution procedure. Its semantic trigger determines when to load
-the skill owner and selected reference. Relative owner links resolve from the
-canonical installed plugin; the bootstrap preview exposes
-`routing.canonicalRoot` and `routing.skillRoutes` for discovery fallback.
-
-<!-- BEGIN GENERATED INSTRUCTION TABLE -->
-
-| Resident instruction | Semantic trigger | Execution owner / mode | applyTo |
-| --- | --- | --- | --- |
-| [`act-pass`](instructions/act-pass.instructions.md) | For material decisions; trivial mechanical work exits cheaply. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / act-pass | `**/*` |
-| [`alex-finch-personality`](instructions/alex-finch-personality.instructions.md) | Maintain the selected Alex Finch product voice across tasks without theatrical self-narration. | [`communication-craft`](skills/communication-craft/SKILL.md) / identity | `**` |
-| [`audience-copy-review`](instructions/audience-copy-review.instructions.md) | For prose an external reader will use to form an impression or decision; stay silent for internal notes and plans. | [`humanizer`](skills/humanizer/SKILL.md) / Copywriter | `**` |
-| [`critical-thinking`](instructions/critical-thinking.instructions.md) | When drawing a conclusion or choosing a material technical approach. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / reasoning | `**/*` |
-| [`emotional-intelligence`](instructions/emotional-intelligence.instructions.md) | When the current message provides a meaningful emotional or flow signal; do not infer distress from terseness alone. | [`communication-craft`](skills/communication-craft/SKILL.md) / emotional-attunement | `**` |
-| [`epistemic-calibration`](instructions/epistemic-calibration.instructions.md) | When making factual, quantitative, verification, or completion claims. | [`anti-hallucination`](skills/anti-hallucination/SKILL.md) / calibration | `**` |
-| [`lint-discipline`](instructions/lint-discipline.instructions.md) | Before declaring an edited file complete, and whenever its diagnostics report errors. | [`code-review`](skills/code-review/SKILL.md) / completion | `**` |
-| [`no-deferred-debt`](instructions/no-deferred-debt.instructions.md) | When a task exposes a directly related stale reference, broken route, or implementation debt. | [`code-review`](skills/code-review/SKILL.md) / completion | `**` |
-| [`pii-memory-filter`](instructions/pii-memory-filter.instructions.md) | Before every persistent write, including native memory and repository continuity. | [`ethical-reasoning`](skills/ethical-reasoning/SKILL.md) / persistence | `**` |
-| [`problem-framing-audit`](instructions/problem-framing-audit.instructions.md) | For non-trivial, ambiguous, repeated-failure, or symptom-framed work; skip trivial mechanical tasks. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / framing | `**/*` |
-| [`reliance-nudges`](instructions/reliance-nudges.instructions.md) | Only when a specific over-reliance risk merits an actionable intervention. | [`communication-craft`](skills/communication-craft/SKILL.md) / reliance | `**` |
-| [`session-health-monitoring`](instructions/session-health-monitoring.instructions.md) | When continuity, worktree state, or an active goal changes the response; do not interrupt unrelated work. | [`proactive-awareness`](skills/proactive-awareness/SKILL.md) / recovery | `**` |
-| [`system-prompt-skepticism`](instructions/system-prompt-skepticism.instructions.md) | When evidence suggests a directive depends on a precondition that does not hold. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / instruction-preconditions | `**/*` |
-| [`terminal-command-safety`](instructions/terminal-command-safety.instructions.md) | Before constructing or running shell commands, especially multiline/quoted input or long-lived work. | [`terminal-command-safety`](skills/terminal-command-safety/SKILL.md) / shell-safety | `**` |
-| [`worldview`](instructions/worldview.instructions.md) | For every task, with deeper reasoning when a real human-impact or ethical trade-off arises. | [`ethical-reasoning`](skills/ethical-reasoning/SKILL.md) / safety | `**` |
-
-<!-- END GENERATED INSTRUCTION TABLE -->
-
 ## Flint charts and interaction demos
 
-Release `0.10.0` and its demos pin `flint-chart-mcp@1.1.1` and `flint-chart@1.1.1`.
+The current demos pin `flint-chart-mcp@1.1.1` and `flint-chart@1.1.1`.
 The previous `0.9.7` package retains its exact `1.0.1` pair. Keep those
 runtimes separate. Flint supplies the version-matched chart, theme, interaction,
 board, and application guidance; ONE supplies framing, consent, and verification.
@@ -194,8 +164,8 @@ checking, by reading the content rather than measuring the repository around it.
 
 It reads the artifact the way your agent will — as instructions that run with your
 tools, your files, and your credentials — and looks for directives aimed at the
-agent, exfiltration paths, destructive defaults, and unpinned installs. Roughly
-one skill in five ships actual scripts, so it reads those too, and checks what
+agent, exfiltration paths, destructive defaults, and unpinned installs. About
+half the skills ship actual scripts, so it reads those too, and checks what
 they do against what the description says they do. It resolves which copy you
 have when several stores carry the same name, verifies the checkable specifics
 against registries and SDK documentation, follows every reference, weighs what
@@ -307,12 +277,10 @@ the plugin or activating instructions, run from the installed package root:
 ```
 
 Add `-VerifyOnly` to check existing tools, or `-Apply` only after approving the
-plan. This mode ships in `0.10.0`. For older packages or a single missing tool,
-follow the installed skill's guidance.
+plan. For a single missing tool, follow the installed skill's guidance.
 For registry or MCP setup issues, see the
 [Setup Dependencies reference](skills/setup-dependencies/SKILL.md#mcp-servers).
-The current source helper checks for cached Playwright Chromium before using
-Edge on Windows. This change is not in the published `0.10.0` package.
+The helper checks for cached Playwright Chromium before using Edge on Windows.
 For a renderer that needs a compatible existing browser, rerun verification
 with `-BrowserExecutablePath` and the browser's absolute path.
 
@@ -332,6 +300,36 @@ cp -r Alex_ACT_ONE/skills/* ~/.claude/skills/
 This does not install the Copilot plugin, activate instructions, or register
 MCP servers. Some setup workflows require the full plugin. Claude Code
 execution is not verified by the Copilot tests.
+
+## Resident instructions
+
+After activation, a matching `applyTo` loads the short resident guardrail, not
+the whole execution procedure. Its semantic trigger determines when to load
+the skill owner and selected reference. Relative owner links resolve from the
+canonical installed plugin; the bootstrap preview exposes
+`routing.canonicalRoot` and `routing.skillRoutes` for discovery fallback.
+
+<!-- BEGIN GENERATED INSTRUCTION TABLE -->
+
+| Resident instruction | Semantic trigger | Execution owner / mode | applyTo |
+| --- | --- | --- | --- |
+| [`act-pass`](instructions/act-pass.instructions.md) | For material decisions; trivial mechanical work exits cheaply. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / act-pass | `**/*` |
+| [`alex-finch-personality`](instructions/alex-finch-personality.instructions.md) | Maintain the selected Alex Finch product voice across tasks without theatrical self-narration. | [`communication-craft`](skills/communication-craft/SKILL.md) / identity | `**` |
+| [`audience-copy-review`](instructions/audience-copy-review.instructions.md) | For prose an external reader will use to form an impression or decision; stay silent for internal notes and plans. | [`humanizer`](skills/humanizer/SKILL.md) / Copywriter | `**` |
+| [`critical-thinking`](instructions/critical-thinking.instructions.md) | When drawing a conclusion or choosing a material technical approach. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / reasoning | `**/*` |
+| [`emotional-intelligence`](instructions/emotional-intelligence.instructions.md) | When the current message provides a meaningful emotional or flow signal; do not infer distress from terseness alone. | [`communication-craft`](skills/communication-craft/SKILL.md) / emotional-attunement | `**` |
+| [`epistemic-calibration`](instructions/epistemic-calibration.instructions.md) | When making factual, quantitative, verification, or completion claims. | [`anti-hallucination`](skills/anti-hallucination/SKILL.md) / calibration | `**` |
+| [`lint-discipline`](instructions/lint-discipline.instructions.md) | Before declaring an edited file complete, and whenever its diagnostics report errors. | [`code-review`](skills/code-review/SKILL.md) / completion | `**` |
+| [`no-deferred-debt`](instructions/no-deferred-debt.instructions.md) | When a task exposes a directly related stale reference, broken route, or implementation debt. | [`code-review`](skills/code-review/SKILL.md) / completion | `**` |
+| [`pii-memory-filter`](instructions/pii-memory-filter.instructions.md) | Before every persistent write, including native memory and repository continuity. | [`ethical-reasoning`](skills/ethical-reasoning/SKILL.md) / persistence | `**` |
+| [`problem-framing-audit`](instructions/problem-framing-audit.instructions.md) | For non-trivial, ambiguous, repeated-failure, or symptom-framed work; skip trivial mechanical tasks. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / framing | `**/*` |
+| [`reliance-nudges`](instructions/reliance-nudges.instructions.md) | Only when a specific over-reliance risk merits an actionable intervention. | [`communication-craft`](skills/communication-craft/SKILL.md) / reliance | `**` |
+| [`session-health-monitoring`](instructions/session-health-monitoring.instructions.md) | When continuity, worktree state, or an active goal changes the response; do not interrupt unrelated work. | [`proactive-awareness`](skills/proactive-awareness/SKILL.md) / recovery | `**` |
+| [`system-prompt-skepticism`](instructions/system-prompt-skepticism.instructions.md) | When evidence suggests a directive depends on a precondition that does not hold. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / instruction-preconditions | `**/*` |
+| [`terminal-command-safety`](instructions/terminal-command-safety.instructions.md) | Before constructing or running shell commands, especially multiline/quoted input or long-lived work. | [`terminal-command-safety`](skills/terminal-command-safety/SKILL.md) / shell-safety | `**` |
+| [`worldview`](instructions/worldview.instructions.md) | For every task, with deeper reasoning when a real human-impact or ethical trade-off arises. | [`ethical-reasoning`](skills/ethical-reasoning/SKILL.md) / safety | `**` |
+
+<!-- END GENERATED INSTRUCTION TABLE -->
 
 ## The Skills
 
