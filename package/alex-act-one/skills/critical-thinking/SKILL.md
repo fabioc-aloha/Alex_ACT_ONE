@@ -6,7 +6,7 @@ lastReviewed: 2026-07-28
 
 # Critical Thinking
 
-Materiality first: trivial mechanical work exits cheaply. For material work, audit the frame before solving. Preserve the [ten-tenet canon](../act-tenets/SKILL.md); a procedure is not a new canon.
+Materiality first: trivial mechanical work exits cheaply. For material work, audit the frame before solving. Preserve the ten-tenet canon; a procedure is not a new canon.
 
 ## Modes
 

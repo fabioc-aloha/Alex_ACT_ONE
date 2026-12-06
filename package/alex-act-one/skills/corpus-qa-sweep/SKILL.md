@@ -28,7 +28,7 @@ sweep. The triage step is not optional polish; it is the skill.
 - A corpus has grown and nobody knows whether old items still hold.
 
 **Do not use this for a single artifact.** One chart, one figure, one report
-goes to [`render-verify`](../render-verify/SKILL.md), which judges a rendered
+goes to `render-verify`, which judges a rendered
 artifact against a failure catalog using human or model judgment. The two
 compose: sweep to find candidates, then judge one.
 
@@ -136,11 +136,11 @@ Step 4 exists.
 
 ## Related skills
 
-- [`render-verify`](../render-verify/SKILL.md) — judge one rendered artifact
+- `render-verify` — judge one rendered artifact
   against a failure catalog. Use it on the items this sweep flags.
-- [`docs-shell`](../docs-shell/SKILL.md) — the shell whose manifest enumerates
+- `docs-shell` — the shell whose manifest enumerates
   the corpus when sweeping a documentation site.
-- [`figure-generator`](../figure-generator/SKILL.md) — contract tests pinning
+- `figure-generator` — contract tests pinning
   headline numbers, the same invariant idea applied to one generated figure.
 
 ## Would Revise If

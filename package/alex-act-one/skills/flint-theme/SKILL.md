@@ -22,7 +22,7 @@ Theme Lab iteration, and visual verification.
    page content into the theme.
 3. **Load Flint's version-matched grammar.** Read `flint://theme-skill` or invoke
    `get_flint_skill` with `{ "skill": "theme" }`. If a missing runtime or
-   host connection blocks both, load [Setup Dependencies](../setup-dependencies/SKILL.md#when-another-skill-is-blocked).
+   host connection blocks both, load Setup Dependencies.
    Do not invent ThemeSpec keys from memory.
 4. **Author the smallest coherent spec.** Return one bare ThemeSpec JSON object,
    not `{ "theme_spec": ... }` and not a complete ChartAssemblyInput. Prefer a
@@ -45,7 +45,7 @@ Theme Lab iteration, and visual verification.
    report what changed after iteration, and name any backend that ignores the
    selected ThemeSpec behavior.
    For an interactive legend/key or themed control, also follow the existing
-   [flint-interactions](../flint-interactions/SKILL.md) acceptance contract.
+   `flint-interactions` acceptance contract.
    Check hide/restore affordances and compiler/console warnings across the
    requested themes. Do not suppress warning output to make a theme appear valid;
    use supported policy overrides and verify the actual result.

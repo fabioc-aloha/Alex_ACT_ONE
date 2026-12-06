@@ -5,6 +5,15 @@ An Unreleased entry does not imply publication, installation, or activation.
 
 ## Unreleased
 
+## 0.11.0 - 2026-12-06
+
+Release route: `v0.11.0:package/alex-act-one`. The owner directed this
+release on 2026-12-06 and will test installation and activation after
+publication, the same manual-install exception recorded for `0.10.0`;
+native installation and activation are not claimed. See the
+[verification record](docs/verification/0.11.0-candidate.md) for gate
+evidence.
+
 - 2026-12-06: Streamlined the installation documentation. The
   first-session guide is now the single self-contained path (install,
   activate, verify, first workflow, host notes, optional tools), and the

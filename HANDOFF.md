@@ -17,10 +17,14 @@
   improvements; implementation is not approved. The next decision is
   [optimization scope](ROADMAP.md#review-cross-domain-optimization-scope).
   No skills, installed state or frozen release payloads changed in this review.
-- GitHub and Alex Mall publish `0.10.0` at `v0.10.0:package/alex-act-one`.
-  The user will test installation and activation afterward. The
-  [verification record](docs/verification/0.10.0-candidate.md) separates
-  automated checks from native install evidence. macOS support is pending.
+- Release `0.11.0` is being published to GitHub and Alex Mall at
+  `v0.11.0:package/alex-act-one`, directed by the owner on 2026-12-06.
+  The user will test installation and activation afterward, the same
+  manual-install exception recorded for `0.10.0`. The
+  [verification record](docs/verification/0.11.0-candidate.md) separates
+  automated checks from native install evidence. The previous release,
+  `0.10.0`, was published 2026-11-25 at `v0.10.0:package/alex-act-one`.
+  macOS support is pending.
 - The previous release is
   [0.9.7](https://github.com/fabioc-aloha/Alex_ACT_ONE/releases/tag/v0.9.7),
   frozen at `32db8b9752e501a5ef4287327fa9f30fe9d53224`. The full same-commit

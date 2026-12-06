@@ -1,12 +1,14 @@
 # Install and host reference
 
-Start with [your first session](getting-started.md). Use this page to check
-what your app supports and what an optional tool unlocks.
+For the step-by-step first install, follow
+[your first session](getting-started.md); it is self-contained and in
+order. This page is the reference behind it: installation sources, host
+support, what each step does, optional tools, and reinstall scripts.
+
+Release version: `0.11.0`. macOS setup is not yet verified; the PowerShell
+setup helper is for the Windows release path.
 
 ## Installation sources
-
-Release version: `0.10.0`. macOS setup is not yet verified; the PowerShell
-setup helper is for the Windows release path.
 
 | Source | What to use it for |
 | --- | --- |
@@ -14,10 +16,10 @@ setup helper is for the Windows release path.
 | Repository | Unreleased source. Direct installation is deprecated and is not the normal setup path. |
 | Optional runtime | Extra tools for specific skills. Installing ONE does not provision these tools or activate instructions. |
 
-Existing installations do not update automatically. After updating, check the
-version and source your app actually loaded before approving profile changes.
-A checkout with the same version is not a
-substitute for the installed package.
+Existing installations do not update automatically. After updating, check
+the version and source your app actually loaded before approving profile
+changes. A checkout with the same version is not a substitute for the
+installed package.
 
 ## Where Alex ACT ONE Works
 
@@ -29,7 +31,8 @@ substitute for the installed package.
 | GitHub Copilot app | Installed plugin | Ask for `bootstrap-core` by name | Check what the app exposes before relying on a tool. |
 
 Tool availability and live chart display depend on the host. See the
-[verification notes](verification/README.md) for the scope of tested behavior.
+[verification notes](verification/README.md) for the scope of tested
+behavior.
 
 ## Install
 
@@ -37,50 +40,55 @@ Tool availability and live chart display depend on the host. See the
 
 #### Mall option
 
-Install **Alex ACT ONE** from Alex Mall. For the exact terminal commands, use
+Install **Alex ACT ONE** from Alex Mall; the terminal commands are in
+[step 1 of the first-session guide](getting-started.md#1-install) and in
 the [README's manual installation appendix](../README.md#appendix-manual-installation).
 
 ### 2. Turn on the always-on instructions, once in each app
 
-If you want ONE's instructions active across conversations, ask the app to
-preview activation using the command or skill name above. Review the target
-profile and proposed changes before approving. If existing instructions
-conflict, stop and see the [conflict procedure](../skills/bootstrap-core/SKILL.md#instruction-conflicts).
-See [first-session verification](getting-started.md#3-verify) to check the result.
+Preview activation with the command or skill name for your app in the
+table above, review the target profile and proposed changes, and approve
+only what you want. Activation is per app and affects every workspace
+using that profile. If the preview reports a conflict, activation stops
+before writing; the summary and the full procedure are in
+[step 2 of the first-session guide](getting-started.md#2-activate) and the
+[bootstrap-core skill](../skills/bootstrap-core/SKILL.md#instruction-conflicts).
 
 ### What you get after each step
 
-- Installing the plugin makes its skills available in apps that discover it.
-- Activating instructions adds the always-on behavior to the selected app's
-  profile. You can use skills without doing this.
-- Setting up a dependency enables the capability that needs it. You can wait
-  until that capability is part of your task.
+- Installing the plugin makes its skills available in apps that discover
+  it.
+- Activating instructions adds the always-on behavior to the selected
+  app's profile. You can use skills without doing this.
+- Setting up a dependency enables the capability that needs it. You can
+  wait until that capability is part of your task.
 
 ### Using Claude Code instead?
 
-ONE's skills follow the Agent Skills format. See the
-[manual copy instructions](../README.md#use-skills-in-claude-code).
-Copilot's activation and command aliases do not transfer. Claude Code execution
-is not verified by ONE's Copilot tests.
+ONE's skills follow the Agent Skills format and are self-contained: copy
+the skill folders into your Claude Code profile as described in the
+[README appendix](../README.md#use-skills-in-claude-code). Copilot's
+activation and command aliases do not transfer. Claude Code execution is
+not verified by ONE's Copilot tests.
 
 ### On Microsoft Scout, register the MCP servers
 
-Enable **Load Copilot CLI skills** and use the same ONE installation as Copilot
-CLI, rather than keeping a second Scout copy. Scout does not expose plugin
-slash commands; ask for skills by name.
-
-If you need Flint or the Playwright fallback, follow the
-[Scout registration guide](../skills/setup-dependencies/SKILL.md#registering-the-servers-with-microsoft-scout).
-Confirm the preview's plugin root matches the one Scout loaded. Review and
-approve any changes, then fully quit and restart Scout. Check the
-required tools in the target app; listing a tool does not prove it can display
-a live chart or save a file.
+Use the same ONE installation as Copilot CLI on Scout, rather than
+keeping a second Scout copy, and enable **Load Copilot CLI skills**.
+Scout does not expose plugin slash commands, so ask for skills by name.
+The short version is in the
+[first-session host notes](getting-started.md#host-notes); the full
+registration procedure is in the
+[Setup Dependencies skill](../skills/setup-dependencies/SKILL.md#registering-the-servers-with-microsoft-scout).
+Confirm the preview's plugin root matches the one Scout loaded, review
+and approve any changes, then fully quit and restart Scout. A listed
+tool does not prove the host can display a live chart or save a file.
 
 ### Optional: extra tools for a few skills
 
-**Skip full dependency setup unless you need it.** Core skills don't require
-these tools. If a dependency blocks the requested output, the skill checks for
-a supported fallback. If none fits, it loads
+Skip full dependency setup unless you need it. Core skills do not require
+these tools. If a dependency blocks the requested output, the skill checks
+for a supported fallback; if none fits, it loads
 [Setup Dependencies](../skills/setup-dependencies/SKILL.md#when-another-skill-is-blocked)
 for a read-only check and asks before installing or registering anything.
 
@@ -98,16 +106,8 @@ package for setup and launch so the pins match.
 
 ### Scripts for reinstalling and optional setup
 
-Use the [README appendix](../README.md#appendix-manual-installation) for the
-full installer or dependency-only preview. The full installer also handles
-plugin installation and instruction activation; it is not necessary for
-ordinary skill use.
-
-#### Reinstall and verify ONE
-
-See [manual reinstall and verification](../README.md#reinstall-and-verify-one).
-
-#### Install or check optional dependencies
-
-See [manual dependency setup](../README.md#install-or-check-optional-dependencies)
-and the [installed-package setup guide](../skills/setup-dependencies/SKILL.md#installed-package-setup).
+The [README appendix](../README.md#appendix-manual-installation) holds the
+script reference: the full installer (installation, activation, and
+dependency setup in one deliberate pass), reinstall and verification, and
+dependency-only preview modes. None of it is needed for ordinary skill
+use.

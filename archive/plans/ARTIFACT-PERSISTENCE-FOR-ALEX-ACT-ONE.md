@@ -4,6 +4,11 @@ Date: 2026-11-07
 
 Status: Repository recovery and instruction-level safeguards implemented; host enforcement remains proposed
 
+Archived 2026-12-06: moved from the repository root to `archive/plans/` per the
+2026-11-08 recovery-retention review disposition. The implemented safeguards
+stand; the proposed host enforcement is tracked in the
+[ROADMAP](../../ROADMAP.md#verify-artifact-delivery-in-supported-hosts).
+
 Audience: Alex ACT ONE maintainer and developers configuring its supported agent hosts
 
 ## The decision
@@ -32,9 +37,9 @@ storage and GitHub backup were incorrectly treated as equivalent.
 The original TheEditor case motivated this guide. This canonical repository's
 own recovery evidence is now indexed in:
 
-- [Recovered reports, helper, and supporting evidence](archive/verification/session-recovery/README.md).
-- [Original/recovered hashes and declared edits](archive/verification/session-recovery/manifest.json).
-- [Current project storage policy](AGENTS.md#project-artifact-storage).
+- [Recovered reports, helper, and supporting evidence](../../archive/verification/session-recovery/README.md).
+- [Original/recovered hashes and declared edits](../../archive/verification/session-recovery/manifest.json).
+- [Current project storage policy](../../AGENTS.md#project-artifact-storage).
 
 These are local case evidence, not material to copy wholesale into the plugin.
 The recovery tests establish recovered-file integrity and navigation; they do
@@ -333,9 +338,9 @@ Hooks that cannot observe arbitrary writes cannot provide that guarantee.
 This document is the requested root-level implementation guide. Alex ACT ONE now
 has indexed repository copies of its stranded project reports, helper, and
 supporting evidence, a tested recovery-integrity checker, a read-only
-[session-artifact detector](skills/proactive-awareness/scripts/check-session-artifacts.cjs),
-a preview-first [multi-account Git auth checker](skills/git-workflow/scripts/check-git-auth.cjs),
-and a [shared instruction-level storage contract](skills/proactive-awareness/references/project-artifact-storage.md).
+[session-artifact detector](../../skills/proactive-awareness/scripts/check-session-artifacts.cjs),
+a preview-first [multi-account Git auth checker](../../skills/git-workflow/scripts/check-git-auth.cjs),
+and a [shared instruction-level storage contract](../../skills/proactive-awareness/references/project-artifact-storage.md).
 The repository guidance, resident session-health contract, bootstrap scaffold,
 and directly coupled workflow owners route delivery through that contract.
 
@@ -343,7 +348,7 @@ This is not the proposed ongoing hook enforcement gate. Local user-profile
 instructions (`~/.copilot/instructions`) were refreshed with explicit approval;
 installed plugin caches, other repositories, and published releases were not
 changed. Fresh-host hook enforcement retains its separate
-[pending delivery work](ROADMAP.md#verify-artifact-delivery-in-supported-hosts).
+[pending delivery work](../../ROADMAP.md#verify-artifact-delivery-in-supported-hosts).
 
 Official references consulted on 2026-11-07:
 

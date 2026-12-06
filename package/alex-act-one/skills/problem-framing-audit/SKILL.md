@@ -8,7 +8,7 @@ lastReviewed: 2026-07-28
 
 Compatibility entrypoint for the step-back protocol and symptom/cause reframe.
 
-Load and follow [critical-thinking](../critical-thinking/SKILL.md) in **framing** mode before proceeding. Pass the original inputs and constraints; use its selected reference and output contract. Do not copy its procedure or load this alias again from the owner.
+Load and follow `critical-thinking` in **framing** mode before proceeding. Pass the original inputs and constraints; use its selected reference and output contract. Do not copy its procedure or load this alias again from the owner.
 
 If the owner is unavailable, report the missing capability and stop. This alias grants no additional write, installation, or publication authority.
 

@@ -35,7 +35,7 @@ blindly.
 Use the installed ONE package, not the current workspace or a source checkout.
 Resolve its root through host plugin discovery or from this skill's actual
 location in the full package. Confirm the root contains the bundled
-[`install-and-check.ps1`](../../install-and-check.ps1) and that it supports
+`install-and-check.ps1` and that it supports
 `-DependenciesOnly`. A copied skill directory by itself is not the full plugin.
 
 On PowerShell hosts, report the pins, registry, and install destinations first:
@@ -57,7 +57,7 @@ do not substitute an unapproved checkout or update the plugin implicitly.
 
 ## Unified Source Setup
 
-The source checkout provides one [root helper](../../install-and-check.ps1).
+The source checkout provides one `install-and-check.ps1` at the plugin root.
 Without switches it connects Alex Mall if missing, refreshes only its catalog and
 reports plugin/dependency versions without installation or activation.
 Marketplace registration and caches can change; this is not a wholly read-only

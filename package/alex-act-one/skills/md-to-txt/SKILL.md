@@ -8,7 +8,7 @@ lastReviewed: 2026-05-26
 
 # Md To Txt
 
-If Pandoc is unavailable, load [Setup Dependencies](../setup-dependencies/SKILL.md#when-another-skill-is-blocked).
+If Pandoc is unavailable, load Setup Dependencies.
 
 Strip all Markdown formatting and produce clean plain text. Useful for clipboard export, email body fallback, accessibility, and as input to text analysis tools.
 
@@ -49,7 +49,7 @@ Override via flags above.
 ## Related
 
 - Markdown linting — pre-flight the source with the project's linter or the `lint-clean-markdown` skill
-- [md-to-word](../md-to-word/SKILL.md) — for formatted output
+- `md-to-word` — for formatted output
 
 ## Would Revise If
 

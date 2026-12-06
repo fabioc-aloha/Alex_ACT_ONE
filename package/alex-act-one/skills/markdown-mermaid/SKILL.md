@@ -121,7 +121,7 @@ Runtime fitting removes wasted viewport space; it does not repair an over-dense 
 | Timeline / roadmap               | Mermaid gantt (but see fragility above) | Native but fragile                   |
 | Free-form / whiteboard           | Excalidraw (external)                   | LLM cannot generate; user draws      |
 | Data / metrics                   | flint-chart plugin                      | Real chart rendering, not diagram    |
-| Brand / hero banner              | [`svg-banner`](../svg-banner/SKILL.md)   | Not a diagram; different domain      |
+| Brand / hero banner              | `svg-banner`   | Not a diagram; different domain      |
 
 For Mermaid alternatives (D2, PlantUML, Graphviz, WaveDrom) with syntax examples and VS Code extension setup, see [`references/tool-ecosystem.md`](references/tool-ecosystem.md).
 
@@ -140,7 +140,7 @@ Bulk content lives in `references/` — loaded on demand:
 
 ## Related
 
-- [`lint-clean-markdown`](../lint-clean-markdown/SKILL.md) — writing markdown that passes `markdownlint` on the first attempt. Reach for it when the concern is lint compliance rather than diagram rendering.
+- `lint-clean-markdown` — writing markdown that passes `markdownlint` on the first attempt. Reach for it when the concern is lint compliance rather than diagram rendering.
 
 ## Falsifiability
 

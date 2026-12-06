@@ -13,7 +13,7 @@ gate passes on supported hosts, this skill copies only manifest-declared
 canonical instructions and their receipt after explicit consent.
 
 The session-health instruction carries the
-[shared artifact storage contract](../proactive-awareness/references/project-artifact-storage.md).
+shared artifact storage contract (in the `proactive-awareness` skill's references).
 Verify its inclusion in the selected installed package and activation preview.
 A canonical-source edit does not update an installed cache or user profile;
 installation and activation remain separately approved steps. Instruction

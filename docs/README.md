@@ -1,6 +1,6 @@
 # Documentation
 
-Release version: `0.10.0`. See the [release highlights](verification/0.10.0-candidate.md#release-highlights).
+Release version: `0.11.0`. See the [release highlights](verification/0.11.0-candidate.md#release-highlights).
 
 ## Use Alex ACT ONE
 

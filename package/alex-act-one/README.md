@@ -34,7 +34,7 @@ requested output, the skill checks for a supported fallback. If none fits, Setup
 Dependencies checks what's missing and asks before installing anything. See
 [optional tools](docs/install.md#optional-extra-tools-for-a-few-skills).
 
-**Release version: `v0.10.0`.** See
+**Release version: `v0.11.0`.** See
 [installation sources](docs/install.md#installation-sources)
 and [host support](docs/install.md#where-alex-act-one-works) before switching apps.
 
@@ -100,6 +100,239 @@ contents. Not every surface reaches every app — see
 
 Large package by design: one install brings all of it, so expect noticeably
 more files on disk and a longer first sync than a single-purpose plugin.
+
+## Flint charts and interaction demos
+
+The current demos pin `flint-chart-mcp@1.1.1` and `flint-chart@1.1.1`.
+The previous `0.9.7` package retains its exact `1.0.1` pair. Keep those
+runtimes separate. Flint supplies the version-matched chart, theme, interaction,
+board, and application guidance; ONE supplies framing, consent, and verification.
+Use `show` for a validated live chart or board on a client with App UI. Static
+exports, backend JSON, and integration into application code are separate paths.
+See the [Flint delivery and integration guidance](skills/flint-chart/SKILL.md).
+
+The [flint-interactions](skills/flint-interactions/SKILL.md) workflow
+distinguishes reader gestures (`interaction_spec`), initial or agent-authored
+state (`updates`), linked boards (`link_spec`), and requested application code.
+It checks incompatible gestures and dropped-interaction warnings, then requires
+observed behavior and reset evidence. Validation or a screenshot alone does not
+prove that an interaction works.
+
+| Offline page | What it demonstrates |
+| --- | --- |
+| [Editorial gallery](skills/flint-chart/resources/flint-showcase.html) | Comparison, time series, composition, relationships, distributions, heatmaps, maps, initial state, and a linked board |
+| [Experimental interaction lab](skills/flint-chart/resources/flint-experimental.html) | Connected trajectories, polar brushing, draggable ordering, story beats, linked views, and separate highlight, zoom, and population filters |
+
+In **Separate highlight, zoom, and filter**, highlighting a team preserves the
+data, zooming changes the period axis, and filtering recomputes total cost.
+The [application-state guide](skills/flint-interactions/references/application-state.md)
+explains how to apply the same pattern in an app. The offline lab reloads a
+prevalidated board when the population changes; it does not run live queries.
+
+Both pages open offline and include synthetic data, inspectable starting specs,
+and static exports from Vega-Lite, ECharts, and Chart.js. The live viewer uses
+Vega-Lite. Native App UI support depends on the host and remains unverified for
+the Flint 1.1.1 runtime.
+
+## Check a draft or rewrite it
+
+Ask "Audit this draft for AI tells; don't edit it" for a read-only report with
+locations, reasons, and optional recasts. Ask "Humanize this draft" for a
+rewrite. Ask "Review this for [audience]" for a before/after proposal that
+waits for your approval.
+
+Supply your house terms or a preferred voice. The [humanizer](skills/humanizer/SKILL.md)
+keeps deliberate vocabulary and treats AI-writing patterns as editing cues,
+not proof of authorship.
+
+## Check a plugin before installing it
+
+Every other skill here assumes it belongs on your machine. This one asks whether
+it does.
+
+Plugin catalogs score the **source** — who published it, how recently the
+repository was updated, whether the license is clear. None of that says the
+plugin is correct, and nothing in a typical publishing pipeline reads the
+content: scanning indexes what exists, packaging validates structure, and no step
+compiles a code sample or follows a link.
+
+So a plugin can sit in the highest trust band and still tell you to install a
+package that does not exist. That is not hypothetical. One top-band,
+first-party plugin claimed a NuGet package that returns zero registry results,
+an SDK API that was never published, and a cited file absent from the entire
+source repository. One registry query was enough to catch the package.
+
+[`evaluate-before-adopting`](skills/evaluate-before-adopting/SKILL.md) does that
+checking, by reading the content rather than measuring the repository around it.
+
+It reads the artifact the way your agent will — as instructions that run with your
+tools, your files, and your credentials — and looks for directives aimed at the
+agent, exfiltration paths, destructive defaults, and unpinned installs. About
+half the skills ship actual scripts, so it reads those too, and checks what
+they do against what the description says they do. It resolves which copy you
+have when several stores carry the same name, verifies the checkable specifics
+against registries and SDK documentation, follows every reference, weighs what
+the freshness stamp actually covers, and judges whether it fits where you are
+putting it.
+
+Safe to run, correct, and worth relying on are three separate questions. A trust
+score answers none of them.
+
+Ask the skill to read the plugin before you install it:
+
+```text
+Evaluate copilot-sdk@alex-mall before I install it.
+```
+
+Any marketplace works, not only this one. Name whatever plugin you were about to
+install and the skill goes and looks at it.
+
+Use it before an install that is hard to reverse or far-reaching: a runtime
+every project loads or a plugin that will hold credentials. Skip it for a
+per-project install you can remove in a second. Judge by what it costs to be
+wrong.
+
+## Where Alex ACT ONE Works
+
+See the [host support table](docs/install.md#where-alex-act-one-works) for
+Copilot CLI, VS Code, the GitHub Copilot app, and Scout.
+
+## Install
+
+Start with [your first session](docs/getting-started.md).
+
+### 1. Install the plugin
+
+See [Mall installation](docs/install.md#1-install-the-plugin).
+
+### 2. Turn on the always-on instructions, once in each app
+
+See [per-app activation and readiness](docs/install.md#2-turn-on-the-always-on-instructions-once-in-each-app).
+
+### What you get after each step
+
+See [installation versus activation](docs/install.md#what-you-get-after-each-step).
+
+### Using Claude Code instead?
+
+See [manual Claude Code setup and its verification limits](docs/install.md#using-claude-code-instead).
+
+### On Microsoft Scout, register the MCP servers
+
+See [Scout registration, shared-root checks, and restart requirements](docs/install.md#on-microsoft-scout-register-the-mcp-servers).
+
+### Optional: extra tools for a few skills
+
+Skip this step unless a task needs an extra tool. See
+[optional tools and fallbacks](docs/install.md#optional-extra-tools-for-a-few-skills).
+
+## Maintainer documentation
+
+See the [roadmap](https://github.com/fabioc-aloha/Alex_ACT_ONE), [testing guide](docs/testing.md), and
+[release checklist](https://github.com/fabioc-aloha/Alex_ACT_ONE).
+
+## Appendix: Manual installation
+
+### Install from Alex Mall in a terminal
+
+Run the first command only if Alex Mall is not already registered:
+
+```powershell
+copilot plugin marketplace add fabioc-aloha/Alex_Skill_Mall
+copilot plugin install alex-act-one@alex-mall
+```
+
+Then [preview activation in the app you use](docs/getting-started.md#2-activate).
+No optional dependencies are needed to try a core skill. Direct repository
+installation is deprecated and can select unreleased source.
+
+### Scripts for reinstalling and optional setup
+
+On Windows, use the [PowerShell helper](install-and-check.ps1) when you
+deliberately want the combined installation, activation, and dependency setup.
+It is not the normal first-session path.
+
+#### Reinstall and verify ONE
+
+From the checkout, start with the status report. It can register or refresh
+the marketplace, but it does not install the plugin or tools. Close hosts
+that may lock the files before applying an update.
+
+```powershell
+.\install-and-check.ps1
+# Only after reviewing the report and approving the changes:
+.\install-and-check.ps1 -Apply
+```
+
+`-Apply` installs or updates the Mall release, activates its instructions, and
+sets up that release's dependencies. It does not use the checkout's pins for
+an installed release. Setup can stop partway through; a successful plugin update
+does not mean every dependency is ready. Restart the host after an update.
+
+#### Install or check optional dependencies
+
+Prefer the [Setup Dependencies skill](skills/setup-dependencies/SKILL.md#when-another-skill-is-blocked)
+when only one task is blocked. To preview full dependency setup without changing
+the plugin or activating instructions, run from the installed package root:
+
+```powershell
+.\install-and-check.ps1 -DependenciesOnly
+```
+
+Add `-VerifyOnly` to check existing tools, or `-Apply` only after approving the
+plan. For a single missing tool, follow the installed skill's guidance.
+For registry or MCP setup issues, see the
+[Setup Dependencies reference](skills/setup-dependencies/SKILL.md#mcp-servers).
+The helper checks for cached Playwright Chromium before using Edge on Windows.
+For a renderer that needs a compatible existing browser, rerun verification
+with `-BrowserExecutablePath` and the browser's absolute path.
+
+### Use skills in Claude Code
+
+For skill-only use, copy the skill folders into your Claude Code profile.
+Each skill is self-contained, including the runtime helpers its scripts
+need. Use `.claude/` in a project instead of `~/.claude/` to scope the copy
+to that project.
+
+```bash
+git clone https://github.com/fabioc-aloha/Alex_ACT_ONE.git
+mkdir -p ~/.claude/skills
+cp -r Alex_ACT_ONE/skills/* ~/.claude/skills/
+```
+
+This does not install the Copilot plugin, activate instructions, or register
+MCP servers. Some setup workflows require the full plugin. Claude Code
+execution is not verified by the Copilot tests.
+
+## Resident instructions
+
+After activation, a matching `applyTo` loads the short resident guardrail, not
+the whole execution procedure. Its semantic trigger determines when to load
+the skill owner and selected reference. Relative owner links resolve from the
+canonical installed plugin; the bootstrap preview exposes
+`routing.canonicalRoot` and `routing.skillRoutes` for discovery fallback.
+
+<!-- BEGIN GENERATED INSTRUCTION TABLE -->
+
+| Resident instruction | Semantic trigger | Execution owner / mode | applyTo |
+| --- | --- | --- | --- |
+| [`act-pass`](instructions/act-pass.instructions.md) | For material decisions; trivial mechanical work exits cheaply. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / act-pass | `**/*` |
+| [`alex-finch-personality`](instructions/alex-finch-personality.instructions.md) | Maintain the selected Alex Finch product voice across tasks without theatrical self-narration. | [`communication-craft`](skills/communication-craft/SKILL.md) / identity | `**` |
+| [`audience-copy-review`](instructions/audience-copy-review.instructions.md) | For prose an external reader will use to form an impression or decision; stay silent for internal notes and plans. | [`humanizer`](skills/humanizer/SKILL.md) / Copywriter | `**` |
+| [`critical-thinking`](instructions/critical-thinking.instructions.md) | When drawing a conclusion or choosing a material technical approach. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / reasoning | `**/*` |
+| [`emotional-intelligence`](instructions/emotional-intelligence.instructions.md) | When the current message provides a meaningful emotional or flow signal; do not infer distress from terseness alone. | [`communication-craft`](skills/communication-craft/SKILL.md) / emotional-attunement | `**` |
+| [`epistemic-calibration`](instructions/epistemic-calibration.instructions.md) | When making factual, quantitative, verification, or completion claims. | [`anti-hallucination`](skills/anti-hallucination/SKILL.md) / calibration | `**` |
+| [`lint-discipline`](instructions/lint-discipline.instructions.md) | Before declaring an edited file complete, and whenever its diagnostics report errors. | [`code-review`](skills/code-review/SKILL.md) / completion | `**` |
+| [`no-deferred-debt`](instructions/no-deferred-debt.instructions.md) | When a task exposes a directly related stale reference, broken route, or implementation debt. | [`code-review`](skills/code-review/SKILL.md) / completion | `**` |
+| [`pii-memory-filter`](instructions/pii-memory-filter.instructions.md) | Before every persistent write, including native memory and repository continuity. | [`ethical-reasoning`](skills/ethical-reasoning/SKILL.md) / persistence | `**` |
+| [`problem-framing-audit`](instructions/problem-framing-audit.instructions.md) | For non-trivial, ambiguous, repeated-failure, or symptom-framed work; skip trivial mechanical tasks. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / framing | `**/*` |
+| [`reliance-nudges`](instructions/reliance-nudges.instructions.md) | Only when a specific over-reliance risk merits an actionable intervention. | [`communication-craft`](skills/communication-craft/SKILL.md) / reliance | `**` |
+| [`session-health-monitoring`](instructions/session-health-monitoring.instructions.md) | When continuity, worktree state, or an active goal changes the response; do not interrupt unrelated work. | [`proactive-awareness`](skills/proactive-awareness/SKILL.md) / recovery | `**` |
+| [`system-prompt-skepticism`](instructions/system-prompt-skepticism.instructions.md) | When evidence suggests a directive depends on a precondition that does not hold. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / instruction-preconditions | `**/*` |
+| [`terminal-command-safety`](instructions/terminal-command-safety.instructions.md) | Before constructing or running shell commands, especially multiline/quoted input or long-lived work. | [`terminal-command-safety`](skills/terminal-command-safety/SKILL.md) / shell-safety | `**` |
+| [`worldview`](instructions/worldview.instructions.md) | For every task, with deeper reasoning when a real human-impact or ethical trade-off arises. | [`ethical-reasoning`](skills/ethical-reasoning/SKILL.md) / safety | `**` |
+
+<!-- END GENERATED INSTRUCTION TABLE -->
 
 ## The Skills
 
@@ -256,239 +489,6 @@ owning skill instead.
 | [`status`](prompts/status.prompt.md) | Report the current project's repository state, recent work, brain QA health (if applicable), and pending handoff items. Use for session orientation or an on-demand project... | [`project-status`](skills/project-status/SKILL.md) / read-only checkpoint |
 
 <!-- END GENERATED PROMPT TABLE -->
-
-## Resident instructions
-
-After activation, a matching `applyTo` loads the short resident guardrail, not
-the whole execution procedure. Its semantic trigger determines when to load
-the skill owner and selected reference. Relative owner links resolve from the
-canonical installed plugin; the bootstrap preview exposes
-`routing.canonicalRoot` and `routing.skillRoutes` for discovery fallback.
-
-<!-- BEGIN GENERATED INSTRUCTION TABLE -->
-
-| Resident instruction | Semantic trigger | Execution owner / mode | applyTo |
-| --- | --- | --- | --- |
-| [`act-pass`](instructions/act-pass.instructions.md) | For material decisions; trivial mechanical work exits cheaply. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / act-pass | `**/*` |
-| [`alex-finch-personality`](instructions/alex-finch-personality.instructions.md) | Maintain the selected Alex Finch product voice across tasks without theatrical self-narration. | [`communication-craft`](skills/communication-craft/SKILL.md) / identity | `**` |
-| [`audience-copy-review`](instructions/audience-copy-review.instructions.md) | For prose an external reader will use to form an impression or decision; stay silent for internal notes and plans. | [`humanizer`](skills/humanizer/SKILL.md) / Copywriter | `**` |
-| [`critical-thinking`](instructions/critical-thinking.instructions.md) | When drawing a conclusion or choosing a material technical approach. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / reasoning | `**/*` |
-| [`emotional-intelligence`](instructions/emotional-intelligence.instructions.md) | When the current message provides a meaningful emotional or flow signal; do not infer distress from terseness alone. | [`communication-craft`](skills/communication-craft/SKILL.md) / emotional-attunement | `**` |
-| [`epistemic-calibration`](instructions/epistemic-calibration.instructions.md) | When making factual, quantitative, verification, or completion claims. | [`anti-hallucination`](skills/anti-hallucination/SKILL.md) / calibration | `**` |
-| [`lint-discipline`](instructions/lint-discipline.instructions.md) | Before declaring an edited file complete, and whenever its diagnostics report errors. | [`code-review`](skills/code-review/SKILL.md) / completion | `**` |
-| [`no-deferred-debt`](instructions/no-deferred-debt.instructions.md) | When a task exposes a directly related stale reference, broken route, or implementation debt. | [`code-review`](skills/code-review/SKILL.md) / completion | `**` |
-| [`pii-memory-filter`](instructions/pii-memory-filter.instructions.md) | Before every persistent write, including native memory and repository continuity. | [`ethical-reasoning`](skills/ethical-reasoning/SKILL.md) / persistence | `**` |
-| [`problem-framing-audit`](instructions/problem-framing-audit.instructions.md) | For non-trivial, ambiguous, repeated-failure, or symptom-framed work; skip trivial mechanical tasks. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / framing | `**/*` |
-| [`reliance-nudges`](instructions/reliance-nudges.instructions.md) | Only when a specific over-reliance risk merits an actionable intervention. | [`communication-craft`](skills/communication-craft/SKILL.md) / reliance | `**` |
-| [`session-health-monitoring`](instructions/session-health-monitoring.instructions.md) | When continuity, worktree state, or an active goal changes the response; do not interrupt unrelated work. | [`proactive-awareness`](skills/proactive-awareness/SKILL.md) / recovery | `**` |
-| [`system-prompt-skepticism`](instructions/system-prompt-skepticism.instructions.md) | When evidence suggests a directive depends on a precondition that does not hold. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / instruction-preconditions | `**/*` |
-| [`terminal-command-safety`](instructions/terminal-command-safety.instructions.md) | Before constructing or running shell commands, especially multiline/quoted input or long-lived work. | [`terminal-command-safety`](skills/terminal-command-safety/SKILL.md) / shell-safety | `**` |
-| [`worldview`](instructions/worldview.instructions.md) | For every task, with deeper reasoning when a real human-impact or ethical trade-off arises. | [`ethical-reasoning`](skills/ethical-reasoning/SKILL.md) / safety | `**` |
-
-<!-- END GENERATED INSTRUCTION TABLE -->
-
-## Flint charts and interaction demos
-
-Release `0.10.0` and its demos pin `flint-chart-mcp@1.1.1` and `flint-chart@1.1.1`.
-The previous `0.9.7` package retains its exact `1.0.1` pair. Keep those
-runtimes separate. Flint supplies the version-matched chart, theme, interaction,
-board, and application guidance; ONE supplies framing, consent, and verification.
-Use `show` for a validated live chart or board on a client with App UI. Static
-exports, backend JSON, and integration into application code are separate paths.
-See the [Flint delivery and integration guidance](skills/flint-chart/SKILL.md).
-
-The [flint-interactions](skills/flint-interactions/SKILL.md) workflow
-distinguishes reader gestures (`interaction_spec`), initial or agent-authored
-state (`updates`), linked boards (`link_spec`), and requested application code.
-It checks incompatible gestures and dropped-interaction warnings, then requires
-observed behavior and reset evidence. Validation or a screenshot alone does not
-prove that an interaction works.
-
-| Offline page | What it demonstrates |
-| --- | --- |
-| [Editorial gallery](skills/flint-chart/resources/flint-showcase.html) | Comparison, time series, composition, relationships, distributions, heatmaps, maps, initial state, and a linked board |
-| [Experimental interaction lab](skills/flint-chart/resources/flint-experimental.html) | Connected trajectories, polar brushing, draggable ordering, story beats, linked views, and separate highlight, zoom, and population filters |
-
-In **Separate highlight, zoom, and filter**, highlighting a team preserves the
-data, zooming changes the period axis, and filtering recomputes total cost.
-The [application-state guide](skills/flint-interactions/references/application-state.md)
-explains how to apply the same pattern in an app. The offline lab reloads a
-prevalidated board when the population changes; it does not run live queries.
-
-Both pages open offline and include synthetic data, inspectable starting specs,
-and static exports from Vega-Lite, ECharts, and Chart.js. The live viewer uses
-Vega-Lite. Native App UI support depends on the host and remains unverified for
-the Flint 1.1.1 runtime.
-
-## Check a draft or rewrite it
-
-Ask "Audit this draft for AI tells; don't edit it" for a read-only report with
-locations, reasons, and optional recasts. Ask "Humanize this draft" for a
-rewrite. Ask "Review this for [audience]" for a before/after proposal that
-waits for your approval.
-
-Supply your house terms or a preferred voice. The [humanizer](skills/humanizer/SKILL.md)
-keeps deliberate vocabulary and treats AI-writing patterns as editing cues,
-not proof of authorship.
-
-## Check a plugin before installing it
-
-Every other skill here assumes it belongs on your machine. This one asks whether
-it does.
-
-Plugin catalogs score the **source** — who published it, how recently the
-repository was updated, whether the license is clear. None of that says the
-plugin is correct, and nothing in a typical publishing pipeline reads the
-content: scanning indexes what exists, packaging validates structure, and no step
-compiles a code sample or follows a link.
-
-So a plugin can sit in the highest trust band and still tell you to install a
-package that does not exist. That is not hypothetical. One top-band,
-first-party plugin claimed a NuGet package that returns zero registry results,
-an SDK API that was never published, and a cited file absent from the entire
-source repository. One registry query was enough to catch the package.
-
-[`evaluate-before-adopting`](skills/evaluate-before-adopting/SKILL.md) does that
-checking, by reading the content rather than measuring the repository around it.
-
-It reads the artifact the way your agent will — as instructions that run with your
-tools, your files, and your credentials — and looks for directives aimed at the
-agent, exfiltration paths, destructive defaults, and unpinned installs. Roughly
-one skill in five ships actual scripts, so it reads those too, and checks what
-they do against what the description says they do. It resolves which copy you
-have when several stores carry the same name, verifies the checkable specifics
-against registries and SDK documentation, follows every reference, weighs what
-the freshness stamp actually covers, and judges whether it fits where you are
-putting it.
-
-Safe to run, correct, and worth relying on are three separate questions. A trust
-score answers none of them.
-
-Ask the skill to read the plugin before you install it:
-
-```text
-Evaluate copilot-sdk@alex-mall before I install it.
-```
-
-Any marketplace works, not only this one. Name whatever plugin you were about to
-install and the skill goes and looks at it.
-
-Use it before an install that is hard to reverse or far-reaching: a runtime
-every project loads or a plugin that will hold credentials. Skip it for a
-per-project install you can remove in a second. Judge by what it costs to be
-wrong.
-
-## Where Alex ACT ONE Works
-
-See the [host support table](docs/install.md#where-alex-act-one-works) for
-Copilot CLI, VS Code, the GitHub Copilot app, and Scout.
-
-## Install
-
-Start with [your first session](docs/getting-started.md).
-
-### 1. Install the plugin
-
-See [Mall installation](docs/install.md#1-install-the-plugin).
-
-### 2. Turn on the always-on instructions, once in each app
-
-See [per-app activation and readiness](docs/install.md#2-turn-on-the-always-on-instructions-once-in-each-app).
-
-### What you get after each step
-
-See [installation versus activation](docs/install.md#what-you-get-after-each-step).
-
-### Using Claude Code instead?
-
-See [manual Claude Code setup and its verification limits](docs/install.md#using-claude-code-instead).
-
-### On Microsoft Scout, register the MCP servers
-
-See [Scout registration, shared-root checks, and restart requirements](docs/install.md#on-microsoft-scout-register-the-mcp-servers).
-
-### Optional: extra tools for a few skills
-
-Skip this step unless a task needs an extra tool. See
-[optional tools and fallbacks](docs/install.md#optional-extra-tools-for-a-few-skills).
-
-## Maintainer documentation
-
-See the [roadmap](https://github.com/fabioc-aloha/Alex_ACT_ONE), [testing guide](docs/testing.md), and
-[release checklist](https://github.com/fabioc-aloha/Alex_ACT_ONE).
-
-## Appendix: Manual installation
-
-### Install from Alex Mall in a terminal
-
-Run the first command only if Alex Mall is not already registered:
-
-```powershell
-copilot plugin marketplace add fabioc-aloha/Alex_Skill_Mall
-copilot plugin install alex-act-one@alex-mall
-```
-
-Then [preview activation in the app you use](docs/getting-started.md#2-activate).
-No optional dependencies are needed to try a core skill. Direct repository
-installation is deprecated and can select unreleased source.
-
-### Scripts for reinstalling and optional setup
-
-On Windows, use the [PowerShell helper](install-and-check.ps1) when you
-deliberately want the combined installation, activation, and dependency setup.
-It is not the normal first-session path.
-
-#### Reinstall and verify ONE
-
-From the checkout, start with the status report. It can register or refresh
-the marketplace, but it does not install the plugin or tools. Close hosts
-that may lock the files before applying an update.
-
-```powershell
-.\install-and-check.ps1
-# Only after reviewing the report and approving the changes:
-.\install-and-check.ps1 -Apply
-```
-
-`-Apply` installs or updates the Mall release, activates its instructions, and
-sets up that release's dependencies. It does not use the checkout's pins for
-an installed release. Setup can stop partway through; a successful plugin update
-does not mean every dependency is ready. Restart the host after an update.
-
-#### Install or check optional dependencies
-
-Prefer the [Setup Dependencies skill](skills/setup-dependencies/SKILL.md#when-another-skill-is-blocked)
-when only one task is blocked. To preview full dependency setup without changing
-the plugin or activating instructions, run from the installed package root:
-
-```powershell
-.\install-and-check.ps1 -DependenciesOnly
-```
-
-Add `-VerifyOnly` to check existing tools, or `-Apply` only after approving the
-plan. This mode ships in `0.10.0`. For older packages or a single missing tool,
-follow the installed skill's guidance.
-For registry or MCP setup issues, see the
-[Setup Dependencies reference](skills/setup-dependencies/SKILL.md#mcp-servers).
-For a renderer that needs a compatible existing browser, rerun verification
-with `-BrowserExecutablePath` and the browser's absolute path.
-
-### Use skills in Claude Code
-
-For skill-only use, copy the skills and their shared scripts into your Claude
-Code profile. Use `.claude/` in a project instead of `~/.claude/` to scope the
-copy to that project.
-
-```bash
-git clone https://github.com/fabioc-aloha/Alex_ACT_ONE.git
-mkdir -p ~/.claude/skills ~/.claude/scripts
-cp -r Alex_ACT_ONE/skills/* ~/.claude/skills/
-cp -r Alex_ACT_ONE/scripts/* ~/.claude/scripts/
-```
-
-This does not install the Copilot plugin, activate instructions, or register
-MCP servers. Some setup workflows require the full plugin. Claude Code
-execution is not verified by the Copilot tests.
 
 ## License
 

@@ -8,7 +8,7 @@ lastReviewed: 2026-11-06
 
 # Md To Eml
 
-If a missing tool blocks the requested output, load [Setup Dependencies](../setup-dependencies/SKILL.md#when-another-skill-is-blocked).
+If a missing tool blocks the requested output, load Setup Dependencies.
 
 > Write in Markdown, send as professional email — works in any email client
 
@@ -205,7 +205,7 @@ For high-fidelity diagrams, pre-render to PNG and include as images.
 
 - Node.js 24+
 - pandoc (for Markdown to HTML conversion)
-- Shared runtime: keep the complete `scripts/shared/` directory at the same relative location, including the image-path and HTML-screening helpers and their transitive imports.
+- Shared runtime: this skill bundles its complete `scripts/shared/` directory; keep it inside the skill folder, including the image-path and HTML-screening helpers and their transitive imports.
 
 ---
 
@@ -238,8 +238,8 @@ For high-fidelity diagrams, pre-render to PNG and include as images.
 
 ## Related Skills
 
-- [md-to-html](../md-to-html/SKILL.md) - sister converter for web page output
-- [md-to-word](../md-to-word/SKILL.md) - sister converter for Word document output
+- `md-to-html` - sister converter for web page output
+- `md-to-word` - sister converter for Word document output
 - Markdown linting - validate the source with the project's linter or the `lint-clean-markdown` skill
 
 ---
