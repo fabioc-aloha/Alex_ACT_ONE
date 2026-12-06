@@ -6,7 +6,7 @@ lastReviewed: 2026-08-11
 
 # Rich Email
 
-Create a reviewable, email-safe HTML message and open it as an unsent New Outlook draft. This skill composes with the existing [md-to-eml](../md-to-eml/SKILL.md) converter and adds only draft composition, validation, and Outlook opening.
+Create a reviewable, email-safe HTML message and open it as an unsent New Outlook draft. This skill composes with the existing `md-to-eml` converter and adds only draft composition, validation, and Outlook opening.
 
 ## When to Use
 
@@ -74,7 +74,7 @@ The helper requires `olk.exe` or `outlook.exe`. Validation-only mode remains ava
 
 | Signal | Action |
 | --- | --- |
-| Pandoc unavailable | Load [Setup Dependencies](../setup-dependencies/SKILL.md#when-another-skill-is-blocked); do not install it without approval. |
+| Pandoc unavailable | Load Setup Dependencies; do not install it without approval. |
 | Bundled `md-to-eml` skill unavailable | Report the missing plugin component; installing Pandoc does not restore it. |
 | Multipart EML or inline-image output | Stop with the helper's clear unsupported-format message; do not open a partial draft. |
 | Missing or malformed headers | Fix Markdown frontmatter and reconvert. |

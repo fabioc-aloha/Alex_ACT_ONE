@@ -5,6 +5,13 @@ An Unreleased entry does not imply publication, installation, or activation.
 
 ## Unreleased
 
+- 2026-12-06: Prepared the Agent Plugins 1.0 migration for v0.11.0
+  (ADR-040, Proposed). `plugin.json` is schema-clean, MCP servers moved to
+  a root `mcp.json`, and all cross-skill references in skills/ are now
+  named mentions instead of relative path links; the four script
+  references bundle their scripts inside the consuming skill. Release is
+  gated on a live `copilot plugin install` test and the Muse edition
+  parity sync.
 - 2026-12-06: Retired Alex_ACT_ONE_Steward and moved its decision register
   and framework documents into this repository (ADR-039). `decisions/` now
   holds ADR-001 to ADR-039 and `docs/framework/` holds the ACT framework

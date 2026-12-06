@@ -19,4 +19,4 @@ If a required capability is unavailable or unsupported, use the optional alex-pl
 
 Respect authenticated-tab sharing and consent. Let the user enter credentials. Do not access unrelated local files, accept terms, purchase, or submit consequential actions without approval. Use disposable/attached helpers for a self-contained check and clean up only resources created for it.
 
-Load the [scenario reference](references/browser-scenarios.md) only for the selected local-file, dynamic-page, authentication, or measurement case. Its old tool names are examples to map through current discovery, not guaranteed APIs. For semantic chart/prose checks use [render-verify](../render-verify/SKILL.md).
+Load the [scenario reference](references/browser-scenarios.md) only for the selected local-file, dynamic-page, authentication, or measurement case. Its old tool names are examples to map through current discovery, not guaranteed APIs. For semantic chart/prose checks use `render-verify`.

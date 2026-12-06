@@ -84,6 +84,6 @@ test('missing chart inputs can be clarified before tool discovery or chart frami
     const chart = readFileSync(join(ROOT, 'skills', 'flint-chart', 'SKILL.md'), 'utf8');
     const clarify = chart.indexOf('plain-text question');
     assert.ok(clarify >= 0 && clarify < chart.indexOf('get_flint_skill'));
-    assert.ok(clarify < chart.indexOf('](../chart-big-idea/SKILL.md)'));
+    assert.ok(clarify < chart.indexOf('`chart-big-idea`'));
     assert.match(chart, /No Flint\s+tool is needed to clarify/i);
 });

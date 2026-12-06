@@ -345,6 +345,6 @@ Authored 2026-07-26, evolved through a per-folder pattern, and unified into a si
 - [`references/shell-reference.md`](references/shell-reference.md) — canonical technical reference (manifest schema, theme, path rewriting, optional features, adoption, local rendering, troubleshooting)
 - [`starter/`](starter) — the adopter-facing starter kit
 - **Related skills**:
-  - [big-idea](../big-idea/SKILL.md) — how to author `hero.subtitle` copy
-  - [markdown-mermaid](../markdown-mermaid/SKILL.md) — Mermaid diagram authoring rules that fire when a doc contains a `mermaid` code block
-  - [svg-banner](../svg-banner/SKILL.md) — branded SVG banner authoring
+  - `big-idea` — how to author `hero.subtitle` copy
+  - `markdown-mermaid` — Mermaid diagram authoring rules that fire when a doc contains a `mermaid` code block
+  - `svg-banner` — branded SVG banner authoring

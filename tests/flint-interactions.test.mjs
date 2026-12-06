@@ -67,12 +67,12 @@ test('verification requires gestures, reset, keyboard behavior, and explicitly s
 test('chart owners explicitly load the interaction workflow without making static charts interactive', () => {
     for (const name of ['flint-chart', 'render-chart']) {
         const text = read('skills', name, 'SKILL.md');
-        assert.ok(text.includes('](../flint-interactions/SKILL.md)'), name);
+        assert.ok(text.includes('`flint-interactions`'), name);
         assert.match(text, /load and follow\s+.*flint-interactions/i, name);
         assert.match(text, /static|only when|when.*request/i, name);
     }
     const verification = read('skills', 'render-verify', 'SKILL.md');
-    assert.ok(verification.includes('](../flint-interactions/SKILL.md)'));
+    assert.ok(verification.includes('`flint-interactions`'));
     assert.match(verification, /gesture.*reset|reset.*gesture/i);
     assert.match(verification, /acceptance.*already.*do not.*reload/is);
 });
@@ -88,9 +88,8 @@ test('installed interaction routes resolve without an adopter skills directory',
     for (const name of ['flint-chart', 'render-chart', 'render-verify']) {
         const file = join(plugin, 'skills', name, 'SKILL.md');
         const text = readFileSync(file, 'utf8');
-        const link = text.match(/\]\((\.\.\/flint-interactions\/SKILL\.md)\)/);
-        assert.ok(link, name);
-        assert.ok(existsSync(resolve(dirname(file), link[1])));
+        assert.ok(text.includes('`flint-interactions`'), name);
+        assert.ok(existsSync(resolve(dirname(file), '../flint-interactions/SKILL.md')));
     }
     assert.equal(existsSync(join(plugin, 'docs')), false);
     const chart = readFileSync(join(plugin, 'skills', 'flint-chart', 'SKILL.md'), 'utf8');

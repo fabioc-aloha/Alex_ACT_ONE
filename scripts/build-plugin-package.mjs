@@ -9,7 +9,7 @@ import links from '../skills/compile-brain/scripts/check-links.cjs';
 import publication from './shared/output-publication.cjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const ROOT_FILES = ['plugin.json', 'manifest.json', 'LICENSE', 'README.md',
+const ROOT_FILES = ['plugin.json', 'mcp.json', 'manifest.json', 'LICENSE', 'README.md',
     'install-and-check.ps1'];
 const DOCS = ['docs/README.md', 'docs/package.md', 'docs/getting-started.md', 'docs/install.md', 'docs/testing.md',
     'docs/launch/evaluation-guide.md',
@@ -105,7 +105,8 @@ export function buildPackage(root, output, { release = false } = {}) {
         const parts = name.split('/');
         return parts.slice(0, -1).map((_, index) => parts.slice(0, index + 1).join('/'));
     }));
-    const repo = JSON.parse(readFileSync(join(root, 'plugin.json'), 'utf8')).repository.url.replace(/\.git$/, '');
+    const pluginRepo = JSON.parse(readFileSync(join(root, 'plugin.json'), 'utf8')).repository;
+    const repo = (typeof pluginRepo === 'string' ? pluginRepo : pluginRepo.url).replace(/\.git$/, '');
     const mapTarget = target => {
         assert.ok(within(root, target), 'Package Markdown reference escapes source repository');
         const name = portable(relative(root, target));

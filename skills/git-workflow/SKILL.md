@@ -16,7 +16,7 @@ Load only the applicable recovery, authentication, or release procedure in [exec
 
 Return the actual command result and resulting branch/worktree state. Do not equate an exit code with broader integration or test success.
 
-Apply the [shared artifact storage contract](../proactive-awareness/references/project-artifact-storage.md)
+Apply the shared artifact storage contract (in the `proactive-awareness` skill's references)
 to project deliverables: check that final files and dependencies are discoverable
 and not ignored. Repository presence, staging, a local commit, a push, and a
 verified remote commit are separate states. Report the observed state; storage

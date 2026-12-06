@@ -17,7 +17,7 @@ test('blocked skills hand off to dependency setup without granting install conse
     assert.match(setup, /supported fallback.*requested output/is);
     for (const name of ['convert', 'docx-to-md', 'html-to-md', 'md-to-eml', 'md-to-html', 'md-to-txt', 'md-to-word',
         'annotate-screenshot', 'rich-email', 'flint-chart', 'flint-theme', 'flint-interactions', 'render-verify']) {
-        assert.match(skill(name), /load \[Setup Dependencies\]\(\.\.\/setup-dependencies\/SKILL\.md(?:#[^)]*)?\)/i, name);
+        assert.match(skill(name), /load Setup Dependencies/i, name);
     }
 });
 
