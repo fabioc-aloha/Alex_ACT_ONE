@@ -205,7 +205,7 @@ For high-fidelity diagrams, pre-render to PNG and include as images.
 
 - Node.js 24+
 - pandoc (for Markdown to HTML conversion)
-- Shared runtime: keep the complete `scripts/shared/` directory at the same relative location, including the image-path and HTML-screening helpers and their transitive imports.
+- Shared runtime: this skill bundles its complete `scripts/shared/` directory; keep it inside the skill folder, including the image-path and HTML-screening helpers and their transitive imports.
 
 ---
 

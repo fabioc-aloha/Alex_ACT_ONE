@@ -16,7 +16,7 @@ const DOCS = ['docs/README.md', 'docs/package.md', 'docs/getting-started.md', 'd
     'docs/verification/README.md', 'docs/verification/flint-browser.md', 'docs/verification/skill-scenarios.json'];
 const MAINTAINER_SCRIPTS = new Set(['scripts/session-recovery.mjs', 'scripts/recover-local-artifacts.mjs',
     'scripts/archive-maintainer-docs.mjs', 'scripts/build-plugin-package.mjs',
-    'scripts/verification-gate.mjs', 'scripts/update-docs.mjs']);
+    'scripts/verification-gate.mjs', 'scripts/update-docs.mjs', 'scripts/sync-skill-vendored.mjs']);
 const sha256 = data => createHash('sha256').update(data).digest('hex');
 const portable = value => value.split(sep).join('/');
 const contentHash = data => {

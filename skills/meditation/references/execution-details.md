@@ -258,12 +258,12 @@ and the missing test rather than reporting that the lesson has been learned.
 After all six steps, including any post-mortem, read back saved records and
 verify local links, task accounting, and applicable repository checks:
 
-- Run the sibling compile-brain link checker over the saved records and
-  resolve every reported miss (resolve the script path against the
-  canonical skill source):
+- Run this skill's bundled link checker over the saved records and resolve
+  every reported miss (resolve the script path against this skill's actual
+  location):
 
   ```bash
-  node "<plugin-root>/skills/compile-brain/scripts/check-links.cjs" HANDOFF.md TODO.md CHANGELOG.md AGENTS.md
+  node "<skill-root>/scripts/check-links.cjs" HANDOFF.md TODO.md CHANGELOG.md AGENTS.md
   ```
 
 - Reconcile task accounting with counts, not impressions. Count open items
