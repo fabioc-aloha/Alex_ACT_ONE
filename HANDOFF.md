@@ -17,8 +17,8 @@
   improvements; implementation is not approved. The next decision is
   [optimization scope](ROADMAP.md#review-cross-domain-optimization-scope).
   No skills, installed state or frozen release payloads changed in this review.
-- Release `0.11.0` is being published to GitHub and Alex Mall at
-  `v0.11.0:package/alex-act-one`, directed by the owner on 2026-12-06.
+- Release `0.11.0` was published to GitHub and Alex Mall at
+  `v0.11.0:package/alex-act-one` on 2026-12-06, directed by the owner.
   The user will test installation and activation afterward, the same
   manual-install exception recorded for `0.10.0`. The
   [verification record](docs/verification/0.11.0-candidate.md) separates
