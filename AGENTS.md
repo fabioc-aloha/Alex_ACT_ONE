@@ -19,7 +19,10 @@ active goals or standing authorization.
 ## Continuity
 
 Read [HANDOFF.md](HANDOFF.md) for current state, blockers, verification, and the
-next action. [ROADMAP.md](ROADMAP.md) is the authoritative pending-work plan;
+next action. Decision records live in [decisions/](decisions/README.md) (the
+register continues at ADR-039; ADR-001 to ADR-038 were inherited from the
+retired Alex_ACT_ONE_Steward, archived 2026-12-06). The ACT framework
+documents live in [docs/framework/](docs/framework/README.md). [ROADMAP.md](ROADMAP.md) is the authoritative pending-work plan;
 [CHANGELOG.md](CHANGELOG.md) holds completed-change history. Keep one backlog,
 not a parallel TODO list. Verification environments and release limits belong
 in [docs/testing.md](docs/testing.md) and

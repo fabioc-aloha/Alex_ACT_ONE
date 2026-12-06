@@ -5,6 +5,11 @@ An Unreleased entry does not imply publication, installation, or activation.
 
 ## Unreleased
 
+- 2026-12-06: Retired Alex_ACT_ONE_Steward and moved its decision register
+  and framework documents into this repository (ADR-039). `decisions/` now
+  holds ADR-001 to ADR-039 and `docs/framework/` holds the ACT framework
+  documents. Steward is archived on GitHub as provenance. No product files
+  (skills, instructions, prompts, packaging) changed.
 - 2026-11-26: Reuse existing Playwright Chromium for Windows renderer checks
   when no browser was selected explicitly. The source helper can use a cached
   revision when Playwright's expected revision is absent and retains Edge when

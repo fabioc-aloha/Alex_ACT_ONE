@@ -2,6 +2,13 @@
 
 ## Current State
 
+- Alex_ACT_ONE_Steward was retired on 2026-12-06
+  ([ADR-039](decisions/ADR-039-retire-steward.md)). Its decision register
+  (ADR-001 to ADR-038) and framework documents were copied into this
+  repository (`decisions/`, `docs/framework/`); new decisions are recorded
+  here. Steward is archived on GitHub as provenance. Coordination across
+  the family repositories is done by the owner's assistant from the
+  repositories themselves.
 - The mission is to maintain and ship Alex ACT ONE. Resume product maintenance,
   verification, and release preparation from [ROADMAP.md](ROADMAP.md), not
   cross-repository recovery or fleet operations.
