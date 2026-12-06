@@ -5,6 +5,14 @@ An Unreleased entry does not imply publication, installation, or activation.
 
 ## Unreleased
 
+- 2026-12-06: Streamlined the installation documentation. The
+  first-session guide is now the single self-contained path (install,
+  activate, verify, first workflow, host notes, optional tools), and the
+  install page is a reference behind it with the same anchors. The README
+  Claude Code appendix now copies only the skill folders, which are
+  self-contained. Also fixed the detached Word converter fixture in the
+  integration lane, which still built the pre-vendoring layout and failed
+  CI on both operating systems after the self-containment merge.
 - 2026-12-06: Made skill folders self-contained (ADR-041, Proposed). The
   document converters and setup-dependencies now bundle the shared runtime
   modules they load under their own `scripts/shared/`, compile-brain
