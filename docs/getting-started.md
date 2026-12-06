@@ -1,27 +1,27 @@
 # Your first session with Alex ACT ONE
 
-Install the pack, approve activation in one app, then try a read-only reasoning
-workflow. You need a working GitHub Copilot setup and Node 24 or newer, but
-**no optional runtime tools**, API tokens, or paid services for this example.
-Copilot CLI is the reference path below; VS Code also exposes the activation
-command. Other hosts have [their own setup steps](install.md#where-alex-act-one-works).
-
-Release version: `0.11.0`.
-Verify the installed version and delivery source;
-this guide does not establish that a host loaded the instructions.
+Install the pack, approve activation in one app, then try a read-only
+reasoning workflow. This page is the whole path, in order; the
+[install reference](install.md) holds supporting tables.
+You need a working GitHub Copilot setup and Node 24 or newer, but
+**no optional runtime tools**, API tokens, or paid services for this
+example. Copilot CLI is the reference path; VS Code also exposes the
+activation command. Release version: `0.11.0`.
 
 ## 1. Install
 
-Install the reviewed release from [Alex Mall](install.md#mall-option). Use the
-[README appendix](../README.md#appendix-manual-installation) for terminal
-commands. You can skip full dependency setup. If a missing tool later blocks
-the requested output, the skill will check for a fallback or ask before
-setting up the dependency.
+Install the reviewed release from the [Mall option](install.md#mall-option);
+the terminal commands are in the
+[README appendix](../README.md#appendix-manual-installation).
+Skip full dependency setup. If a missing tool later blocks the requested output, the
+skill will check for a supported fallback or ask before setting up the
+dependency.
 
-Open a Copilot session and confirm it discovers the installed `bootstrap-core`
-and `critical-thinking` skills. If either is missing, stop and check the loaded
-plugin root and version; do not activate from an unrelated checkout.
-See [installation options](install.md#1-install-the-plugin).
+Open a Copilot session and confirm it discovers the installed
+`bootstrap-core` and `critical-thinking` skills. If either is missing,
+stop and check the loaded plugin root and version; do not activate from an
+unrelated checkout. A same-version checkout is not a substitute for the
+installed package, and installations do not update automatically.
 
 ## 2. Activate
 
@@ -34,14 +34,16 @@ In the app where you want the always-on instructions, run:
 If that command is unavailable, ask: "Use the installed Alex ACT ONE
 bootstrap-core skill to preview activation. Do not apply it yet."
 
-Review the installed version, target profile, and proposed file actions.
-Activation affects every workspace using that profile, not just this project.
-Give approval only for the target and actions you want. Installing the plugin
-alone does not activate instructions; repeat activation in each app you use.
+The preview writes nothing. Review the installed version, target profile,
+and proposed file actions. Activation affects every workspace using that
+profile, not just this project, so give approval only for the target and
+actions you want. Installing the plugin alone does not activate
+instructions; repeat activation in each app you use.
 
-Activation stops before writing if instructions conflict. Review the
-[conflict procedure](../skills/bootstrap-core/SKILL.md#instruction-conflicts);
-do not add an overwrite flag to get past it.
+If the preview reports a conflict, activation stops before writing. A
+matching file exists that the activation record does not own. Do not add
+an overwrite flag to get past it: back up the named files, review what
+would be replaced, and approve only a separately previewed overwrite.
 
 ## 3. Verify
 
@@ -53,13 +55,14 @@ Do not apply or repair anything. Tell me whether every instruction and the
 activation record would be preserved without changes.
 ```
 
-The preview should show no pending changes for the same version and profile.
-Investigate missing or changed files before continuing.
+The preview should show no pending changes for the same version and
+profile. Investigate missing or changed files before continuing.
 
-This verifies files, not that the host has loaded them. Start a new session
-(fully restart Scout), then ask the host to list the active Alex instructions
-and their source paths. If it cannot expose that evidence, record host loading
-as **unverified**. A plausible answer to the next exercise does not prove it.
+This verifies files, not that the host has loaded them. Start a new
+session (fully restart Scout), then ask the host to list the active Alex
+instructions and their source paths. If it cannot expose that evidence,
+record host loading as **unverified**. A plausible answer to the next
+exercise does not prove activation worked.
 
 ## 4. Try one workflow
 
@@ -79,14 +82,27 @@ than choosing a rewrite or cache without evidence.
 ```
 
 Look for competing explanations, evidence that could rule each out, and a
-specific next measurement. The response should distinguish the reported delay
-from measured facts and leave files unchanged. Exact wording is not the test.
-This is one practice case, not evidence of general reliability gains.
+specific next measurement. The response should distinguish the reported
+delay from measured facts and leave files unchanged. Exact wording is not
+the test. This is one practice case, not evidence of general reliability
+gains.
+
+## Host notes
+
+- **VS Code:** the same plugin and activation command as above.
+- **GitHub Copilot app:** ask for `bootstrap-core` by name; the app does
+  not expose plugin slash commands.
+- **Microsoft Scout:** enable **Load Copilot CLI skills**, reuse the
+  Copilot CLI installation, and ask for skills by name. For the Flint or
+  Playwright servers, ask for `setup-dependencies`, approve its
+  registration preview, and confirm the plugin root matches the one Scout
+  loaded; then fully quit and restart Scout.
 
 ## What to try next
 
-- [Skills and commands](../README.md#the-skills): choose a workflow for your work.
-- [Optional tools](install.md#optional-extra-tools-for-a-few-skills): set up only
-    what the skills you use need.
-- [Flint demos](README.md#flint-demonstrations): try charts in a browser without
-    installing an MCP server.
+- [Skills and commands](../README.md#the-skills): choose a workflow for
+  your work.
+- [Optional tools](install.md#optional-extra-tools-for-a-few-skills):
+  set up only what the skills you use need.
+- [Flint demos](README.md#flint-demonstrations): try charts in a browser
+  without installing an MCP server.

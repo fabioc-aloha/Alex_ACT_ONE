@@ -338,7 +338,7 @@ test('real detached Word converter loads the documented shared closure and creat
     const unrelated = path.join(directory, 'unrelated working directory');
     fs.mkdirSync(converterDir, { recursive: true });
     fs.mkdirSync(unrelated);
-    fs.cpSync(path.join(ROOT, 'scripts', 'shared'), path.join(detached, 'scripts', 'shared'), { recursive: true });
+    fs.cpSync(path.join(ROOT, 'skills', 'md-to-word', 'scripts', 'shared'), path.join(converterDir, 'shared'), { recursive: true });
     fs.copyFileSync(path.join(ROOT, 'skills', 'md-to-word', 'scripts', 'md-to-word.cjs'),
         path.join(converterDir, 'md-to-word.cjs'));
     const source = path.join(unrelated, 'source.md');
