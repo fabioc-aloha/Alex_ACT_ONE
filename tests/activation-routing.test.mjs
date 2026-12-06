@@ -62,13 +62,14 @@ test('continuity consumers read current handoff state and the authoritative task
     }
 });
 
-test('brain command guidance resolves executables from the plugin rather than the target', () => {
+test('brain command guidance resolves executables bundled with the skill rather than the target', () => {
     for (const parts of [
         ['skills', 'assess-brain', 'SKILL.md'],
         ['skills', 'compile-brain', 'SKILL.md'],
     ]) {
         const text = read(...parts);
-        assert.match(text, /<plugin-root>/);
+        assert.match(text, /<skill-root>/);
+        assert.match(text, /scripts\\(?:assess-brain|scaffold-platform)\.cjs/);
         assert.doesNotMatch(text, /^node scripts\/(?:assess-brain|scaffold-platform)\.cjs/m);
     }
     assert.ok(read('prompts', 'assess-brain.prompt.md').includes('](../skills/assess-brain/SKILL.md)'));

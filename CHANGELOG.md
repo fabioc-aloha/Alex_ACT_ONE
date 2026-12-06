@@ -5,6 +5,15 @@ An Unreleased entry does not imply publication, installation, or activation.
 
 ## Unreleased
 
+- 2026-12-06: Made skill folders self-contained (ADR-041, Proposed). The
+  document converters and setup-dependencies now bundle the shared runtime
+  modules they load under their own `scripts/shared/`, compile-brain
+  bundles the scaffold command, meditation bundles the link checker, and
+  the assess-brain documentation uses its bundled analyzer. Copies are
+  generated from the canonical sources by
+  `scripts/sync-skill-vendored.mjs` and verified by test. bootstrap-core
+  is unchanged: it was reviewed the same day and kept, since copying the
+  always-on instructions into the user profile is its function.
 - 2026-12-06: Prepared the Agent Plugins 1.0 migration for v0.11.0
   (ADR-040, Proposed). `plugin.json` is schema-clean, MCP servers moved to
   a root `mcp.json`, and all cross-skill references in skills/ are now

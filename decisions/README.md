@@ -48,6 +48,7 @@ otherwise unchanged.
 | [ADR-038](ADR-038-runtime-behavior-validation.md) | Add Runtime Behavior Validation to Steward Duties | Proposed | Observable conditions only |
 | [ADR-039](ADR-039-retire-steward.md) | Retire Alex_ACT_ONE_Steward and move decisions into Alex_ACT_ONE | Accepted | A second maintainer needs a neutral governance home, an audit requires independently held records, or a cold-surface handover fails for lack of this register |
 | [ADR-040](ADR-040-agent-plugins-1-manifest-and-name-based-routes.md) | Adopt the Agent Plugins 1.0 manifest and name-based skill routes | Proposed | A live install test shows prompts or MCP registration regress under the 1.0 format, or a host requires resolvable file routes again |
+| [ADR-041](ADR-041-vendor-shared-modules-into-skills.md) | Vendor shared runtime modules into the skills that use them | Proposed | A host gains per-skill dependency declarations, or sync failures show the duplication cost exceeds the value |
 
 ## What earns a record
 

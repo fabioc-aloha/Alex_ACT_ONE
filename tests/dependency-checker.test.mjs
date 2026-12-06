@@ -25,11 +25,11 @@ function fixture(t) {
     const directory = mkdtempSync(join(tmpdir(), 'one-dependency-checker-'));
     t.after(() => rmSync(directory, { recursive: true, force: true }));
     const script = join(directory, 'skills', 'setup-dependencies', 'scripts', 'check-dependencies.cjs');
-    const shared = join(directory, 'scripts', 'shared');
+    const shared = join(directory, 'skills', 'setup-dependencies', 'scripts', 'shared');
     mkdirSync(dirname(script), { recursive: true });
     mkdirSync(shared, { recursive: true });
     writeFileSync(script, readFileSync(join(root, 'skills', 'setup-dependencies', 'scripts', 'check-dependencies.cjs')));
-    writeFileSync(join(shared, 'dependencies.cjs'), readFileSync(join(root, 'scripts', 'shared', 'dependencies.cjs')));
+    writeFileSync(join(shared, 'dependencies.cjs'), readFileSync(join(root, 'skills', 'setup-dependencies', 'scripts', 'shared', 'dependencies.cjs')));
     writeFileSync(join(shared, 'runtime-status.cjs'), `
 const deps = require('./dependencies.cjs');
 module.exports = {
