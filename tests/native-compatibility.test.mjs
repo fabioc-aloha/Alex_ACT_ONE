@@ -92,7 +92,7 @@ for (const [alias, owner, mode] of [
     test(`${alias} selects a canonical mode without a second procedure`, () => {
         const text = read('skills', alias, 'SKILL.md');
         assert.ok(body(text).length < 2000, alias);
-        assert.ok(text.includes(`](../${owner}/SKILL.md)`));
+        assert.ok(text.includes(`\`${owner}\``));
         assert.match(text, new RegExp(mode, 'i'));
         const ownerText = read('skills', owner, 'SKILL.md');
         assert.doesNotMatch(ownerText, new RegExp(`load.*\\]\\(\\.\\./${alias}/SKILL\\.md\\)`, 'i'));
@@ -172,7 +172,7 @@ test('read-only recovery is shared without inheriting meditation writes', () => 
     assert.match(text, /native.*history|history.*native/i);
     assert.doesNotMatch(text, /Read `\/memories\/session\/`/);
     for (const owner of ['project-status', 'meditation']) {
-        assert.ok(read('skills', owner, 'SKILL.md').includes('](../proactive-awareness/SKILL.md)'));
+        assert.ok(read('skills', owner, 'SKILL.md').includes('`proactive-awareness`'));
     }
     assert.match(read('skills', 'meditation', 'SKILL.md'), /does not authorize skill creation|does not authorize.*capabilit/i);
 });
@@ -217,9 +217,9 @@ test('activated copies expose canonical skill routes from an arbitrary working d
 });
 
 test('native availability does not silently remove legacy integrations', () => {
-    const plugin = JSON.parse(read('plugin.json'));
-    assert.ok(plugin.mcpServers['alex-playwright']);
-    assert.equal(plugin.commands, 'prompts');
+    const mcp = JSON.parse(read('mcp.json'));
+    assert.ok(mcp.mcpServers['alex-playwright']);
+    assert.ok(JSON.parse(read('manifest.json')).assets.prompts.length > 0);
     assert.match(read('skills', 'bootstrap-core', 'SKILL.md'), /legacy|compatibility/i);
     assert.doesNotMatch(read('README.md'), /Copilot CLI has no browser at all/);
 });

@@ -68,7 +68,7 @@ test('render verification checks actual decode and geometry without frozen host 
     assert.match(text, /naturalWidth/);
     assert.match(text, /getBoundingClientRect/);
     assert.match(text, /(?:decode|decoding)/i);
-    assert.ok(text.includes('](../browser-tools/SKILL.md)'));
+    assert.ok(text.includes('`browser-tools`'));
     assert.doesNotMatch(text, /\*\*CLI always|\| GitHub Copilot CLI\s+\| None/);
     assert.doesNotMatch(text, /Screenshot and console access are sufficient/i);
 });
@@ -78,7 +78,7 @@ test('theme verification includes persistent controls and does not silence nativ
     assert.match(text, /(?:legend|key).*(?:control|toggle)/i);
     assert.match(text, /(?:compiler|console).*warning/i);
     assert.match(text, /(?:not|never|do not).*(?:suppress|silence|hide).*warning/i);
-    assert.ok(text.includes('](../flint-interactions/SKILL.md)'));
+    assert.ok(text.includes('`flint-interactions`'));
 });
 
 test('UAT references are shipped behind thin, installed-package skill routes', (t) => {

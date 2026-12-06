@@ -8,7 +8,7 @@ lastReviewed: 2026-11-06
 
 # Md To Word
 
-If a missing tool blocks the requested output, load [Setup Dependencies](../setup-dependencies/SKILL.md#when-another-skill-is-blocked).
+If a missing tool blocks the requested output, load Setup Dependencies.
 
 > One command to professional Word documents — diagrams, tables, and formatting done right on first attempt.
 

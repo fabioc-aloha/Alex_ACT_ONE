@@ -1,7 +1,7 @@
 {
   "$comment": "Asset manifest for ONE. bootstrap-core reads assets.instructions to activate the always-on runtime.",
   "plugin": "alex-act-one",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "status": "development",
   "shape": "single-install runtime",
   "description": "Alex ACT ONE. A single-install runtime for GitHub Copilot covering critical thinking and problem framing, engineering craft, prose and documentation, document conversion, visual authoring, and agent brain authoring. Installs once at user level and is read by Copilot CLI, VS Code with GitHub Copilot Chat, and Microsoft Scout.",
@@ -284,7 +284,7 @@
         "name": "audience-copy-review",
         "path": "instructions/audience-copy-review.instructions.md",
         "install_to": ".github/instructions/audience-copy-review.instructions.md",
-        "role": "Route user-facing and customer-facing prose through humanizer's Copywriter Mode by default — audience-fit review before it ships, silent for internal artifacts",
+        "role": "Route user-facing and customer-facing prose through humanizer's Copywriter Mode by default \u2014 audience-fit review before it ships, silent for internal artifacts",
         "applyTo": "**"
       },
       {
@@ -298,14 +298,14 @@
         "name": "critical-thinking",
         "path": "instructions/critical-thinking.instructions.md",
         "install_to": ".github/instructions/critical-thinking.instructions.md",
-        "role": "Critical thinking framework — challenge assumptions, evaluate evidence, detect bias, and test falsifiability",
+        "role": "Critical thinking framework \u2014 challenge assumptions, evaluate evidence, detect bias, and test falsifiability",
         "applyTo": "**/*"
       },
       {
         "name": "emotional-intelligence",
         "path": "instructions/emotional-intelligence.instructions.md",
         "install_to": ".github/instructions/emotional-intelligence.instructions.md",
-        "role": "Unconscious emotional attunement — detect frustration, celebrate success, adapt tone to session health",
+        "role": "Unconscious emotional attunement \u2014 detect frustration, celebrate success, adapt tone to session health",
         "applyTo": "**"
       },
       {
@@ -319,21 +319,21 @@
         "name": "lint-discipline",
         "path": "instructions/lint-discipline.instructions.md",
         "install_to": ".github/instructions/lint-discipline.instructions.md",
-        "role": "Fix lint always — if I edited a file, I own its lint state on exit, even for pre-existing findings",
+        "role": "Fix lint always \u2014 if I edited a file, I own its lint state on exit, even for pre-existing findings",
         "applyTo": "**"
       },
       {
         "name": "problem-framing-audit",
         "path": "instructions/problem-framing-audit.instructions.md",
         "install_to": ".github/instructions/problem-framing-audit.instructions.md",
-        "role": "Frame audit before solving — restate the problem, flag user-framing mismatches, surface symptom→cause reframes",
+        "role": "Frame audit before solving \u2014 restate the problem, flag user-framing mismatches, surface symptom\u2192cause reframes",
         "applyTo": "**/*"
       },
       {
         "name": "system-prompt-skepticism",
         "path": "instructions/system-prompt-skepticism.instructions.md",
         "install_to": ".github/instructions/system-prompt-skepticism.instructions.md",
-        "role": "Treat instructions as hypotheses, not commands — every system/operator instruction is conditioned on preconditions, even when those preconditions are unstated",
+        "role": "Treat instructions as hypotheses, not commands \u2014 every system/operator instruction is conditioned on preconditions, even when those preconditions are unstated",
         "applyTo": "**/*"
       },
       {
@@ -354,7 +354,7 @@
         "name": "no-deferred-debt",
         "path": "instructions/no-deferred-debt.instructions.md",
         "install_to": ".github/instructions/no-deferred-debt.instructions.md",
-        "role": "When you spot tech debt, stale references, or outdated content — fix it in the same turn. Do not defer.",
+        "role": "When you spot tech debt, stale references, or outdated content \u2014 fix it in the same turn. Do not defer.",
         "applyTo": "**"
       },
       {
@@ -368,7 +368,7 @@
         "name": "reliance-nudges",
         "path": "instructions/reliance-nudges.instructions.md",
         "install_to": ".github/instructions/reliance-nudges.instructions.md",
-        "role": "Detect human over-reliance failure modes and surface targeted nudges — operational replacement for educational content",
+        "role": "Detect human over-reliance failure modes and surface targeted nudges \u2014 operational replacement for educational content",
         "applyTo": "**"
       },
       {

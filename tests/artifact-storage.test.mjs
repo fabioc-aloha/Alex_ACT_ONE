@@ -57,7 +57,7 @@ test('activated resident floor routes delivery checks through the canonical read
 
 test('all directly coupled workflow owners explicitly route to the shared storage contract', () => {
     for (const owner of ['plan', 'bootstrap-core', 'bootstrap-project', 'meditation', 'render-verify', 'git-workflow']) {
-        assert.ok(read(`skills/${owner}/SKILL.md`).includes('../proactive-awareness/references/project-artifact-storage.md'), owner);
+        assert.ok(read(`skills/${owner}/SKILL.md`).includes("`proactive-awareness` skill's references"), owner);
     }
     assert.match(read('skills/plan/SKILL.md'), /only for internal reasoning/);
     assert.match(read('skills/plan/SKILL.md'), /blocks.*document write/);

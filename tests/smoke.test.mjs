@@ -39,6 +39,7 @@ function markdownFiles() {
 
 const manifest = readJson('manifest.json');
 const pluginJson = readJson('plugin.json');
+const mcpJson = readJson('mcp.json');
 const { MCP_SERVERS } = require(join(ROOT, 'scripts', 'shared', 'dependencies.cjs'));
 const { runtimeRoutes } = require(join(ROOT, 'scripts', 'shared', 'runtime-status.cjs'));
 
@@ -104,7 +105,7 @@ describe('plugin.json', () => {
         // stays `playwright`. That indirection is intentional and easy to break
         // by renaming one side only.
         const routes = launcherRoutes();
-        for (const [name, spec] of Object.entries(pluginJson.mcpServers || {})) {
+        for (const [name, spec] of Object.entries(mcpJson.mcpServers || {})) {
             const route = routeOf(spec);
             assert.ok(route, `server "${name}" does not invoke the runtime launcher`);
             assert.ok(routes[route], `server "${name}" invokes unknown launcher route "${route}"`);
@@ -112,17 +113,15 @@ describe('plugin.json', () => {
     });
 
     test('every declared server points at a launcher that exists', () => {
-        for (const [name, spec] of Object.entries(pluginJson.mcpServers || {})) {
-            const rel = (spec.args || []).find((a) => a.endsWith('runtime-launcher.mjs'));
+        for (const [name, spec] of Object.entries(mcpJson.mcpServers || {})) {
+            const rel = (spec.args || []).find((a) => a.endsWith('runtime-launcher.mjs'))?.replace(/^\$\{PLUGIN_ROOT\}\//, '');
             assert.ok(existsSync(join(ROOT, rel)), `server "${name}" references a missing launcher: ${rel}`);
         }
     });
 
-    test('skills and commands directories resolve', () => {
-        for (const key of ['skills', 'commands']) {
-            const dir = pluginJson[key];
-            assert.ok(dir, `plugin.json has no "${key}"`);
-            assert.ok(existsSync(join(ROOT, dir)), `plugin.json "${key}" points at a missing directory: ${dir}`);
+    test('skills and prompts directories resolve by convention', () => {
+        for (const dir of ['skills', 'prompts']) {
+            assert.ok(existsSync(join(ROOT, dir)), `convention directory is missing: ${dir}`);
         }
     });
 });
@@ -313,7 +312,7 @@ describe('documented counts', () => {
         skills: manifest.assets.skills.length,
         instructions: manifest.assets.instructions.length,
         commands: manifest.assets.prompts.length,
-        servers: Object.keys(pluginJson.mcpServers || {}).length,
+        servers: Object.keys(mcpJson.mcpServers || {}).length,
     });
 
     const patterns = {

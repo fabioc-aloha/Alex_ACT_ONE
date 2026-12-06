@@ -17,7 +17,7 @@ Review is read-only: do not modify input files or fix findings without a separat
 | specialist | [NASA/extension audit checklists](references/advanced-audits.md), only when explicitly applicable |
 | completion | [Lint ownership](references/runtime-lint-discipline.md) and [scoped debt handling](references/runtime-no-deferred-debt.md); running completion checks does not require a separate code review |
 
-Report reproducible defects with location, consequence, confidence, and severity. Check false-positive explanations. For explicit vulnerability review, use an available dedicated security-review capability; do not claim it exists on every host. General decision critique belongs to [critical-thinking](../critical-thinking/SKILL.md), not a forced code-diff workflow.
+Report reproducible defects with location, consequence, confidence, and severity. Check false-positive explanations. For explicit vulnerability review, use an available dedicated security-review capability; do not claim it exists on every host. General decision critique belongs to `critical-thinking`, not a forced code-diff workflow.
 
 Missing tools/references are explicit limitations, not a clean result. Preserve user work and approval boundaries.
 

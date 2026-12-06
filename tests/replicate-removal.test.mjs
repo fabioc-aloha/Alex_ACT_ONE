@@ -10,7 +10,7 @@ const require = createRequire(import.meta.url);
 const deps = require('../scripts/shared/dependencies.cjs');
 
 test('retired image provider is absent from declared assets, provisioning, and CI runtime', () => {
-    const plugin = JSON.parse(readFileSync(join(root, 'plugin.json'), 'utf8'));
+    const plugin = JSON.parse(readFileSync(join(root, 'mcp.json'), 'utf8'));
     const manifest = JSON.parse(readFileSync(join(root, 'manifest.json'), 'utf8'));
     const runtime = JSON.parse(readFileSync(join(root, 'ci', 'runtime', 'package.json'), 'utf8'));
     assert.deepEqual(Object.keys(plugin.mcpServers).sort(), ['alex-playwright', 'flint']);

@@ -13,7 +13,7 @@ test('chart prompt selects the owner that links all bundled activation dependenc
     const owner = read('skills', 'render-chart', 'SKILL.md');
     assert.ok(prompt.includes('](../skills/render-chart/SKILL.md)'));
     for (const name of ['chart-big-idea', 'flint-chart', 'flint-interactions', 'render-verify']) {
-        assert.ok(owner.includes(`](../${name}/SKILL.md)`), `Missing bundled route for ${name}`);
+        assert.ok(owner.includes(`\`${name}\``), `Missing bundled route for ${name}`);
     }
     assert.match(owner, /installed (?:plugin|ONE)/i);
     assert.match(owner, /skill tool/i);
@@ -39,11 +39,9 @@ test('chart routes resolve from an installed package without adopter skill folde
     const ownerPath = resolve(plugin, 'prompts', entry[1]);
     assert.ok(existsSync(ownerPath));
     const owner = readFileSync(ownerPath, 'utf8');
-    const routes = [...owner.matchAll(/\]\((\.\.\/([^/]+)\/SKILL\.md)\)/g)];
     for (const name of expected.filter((name) => name !== 'render-chart')) {
-        const route = routes.find((match) => match[2] === name);
-        assert.ok(route, `No installed route for ${name}`);
-        assert.ok(existsSync(resolve(dirname(ownerPath), route[1])));
+        assert.ok(owner.includes(`\`${name}\``), `No installed route for ${name}`);
+        assert.ok(existsSync(resolve(dirname(ownerPath), `../${name}/SKILL.md`)), `Route target missing for ${name}`);
     }
     assert.equal(existsSync(join(adopter, 'skills')), false);
     assert.equal(existsSync(join(adopter, '.github', 'skills')), false);
@@ -80,5 +78,5 @@ test('Big Idea routes chart work to the bundled owner', () => {
     const text = read('skills', 'big-idea', 'SKILL.md');
     assert.doesNotMatch(text, /flint-chart-plugin/);
     assert.match(text, /bundled.*chart-big-idea/);
-    assert.ok(text.includes('](../chart-big-idea/SKILL.md)'));
+    assert.ok(text.includes('`chart-big-idea`'));
 });

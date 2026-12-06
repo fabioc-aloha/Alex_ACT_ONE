@@ -8,7 +8,7 @@ lastReviewed: 2026-05-29
 
 > Anti-hallucination prevents fabrication. Awareness detects errors. Critical thinking challenges reasoning that produces polished, well-sourced, confidently wrong conclusions.
 
-This is the first leg of the epistemic triad ([critical-thinking](../critical-thinking/SKILL.md) names the other two). It fires *before generation*, not after — stop the fabrication at the source, don't try to detect it downstream.
+This is the first leg of the epistemic triad (`critical-thinking` names the other two). It fires *before generation*, not after — stop the fabrication at the source, don't try to detect it downstream.
 
 ## When to Use
 
@@ -94,17 +94,17 @@ Quantitative claims need reproducible evidence. A model can produce a correct ca
 
 | Sibling | What it adds |
 |---|---|
-| [epistemic-calibration](../../instructions/epistemic-calibration.instructions.md) | The always-on signal tables that fire this discipline at runtime; the calibration vocabulary ("I don't know" > confident lie) |
-| [critical-thinking](../critical-thinking/SKILL.md) | The third leg of the epistemic triad — challenges reasoning *after* generation; this skill prevents the inputs that reasoning would otherwise compound |
-| [system-prompt-skepticism](../../instructions/system-prompt-skepticism.instructions.md) | Applies the same don't-invent discipline to instruction interpretation: don't fabricate preconditions, don't confabulate rationale |
+| epistemic-calibration | The always-on signal tables that fire this discipline at runtime; the calibration vocabulary ("I don't know" > confident lie) |
+| `critical-thinking` | The third leg of the epistemic triad — challenges reasoning *after* generation; this skill prevents the inputs that reasoning would otherwise compound |
+| system-prompt-skepticism | Applies the same don't-invent discipline to instruction interpretation: don't fabricate preconditions, don't confabulate rationale |
 
 ## The Three Legs of Epistemic Integrity
 
 | Skill | Question | Catches |
 |---|---|---|
 | **anti-hallucination** (this) | Am I making something up? | Fabricated facts, invented APIs, citation confabulation |
-| **awareness** (via [epistemic-calibration](../../instructions/epistemic-calibration.instructions.md)) | Am I wrong about something? | Retry loops, overconfidence, version errors, manipulation |
-| **critical-thinking** (via [critical-thinking](../critical-thinking/SKILL.md)) | Am I right for the right reasons? | Bad reasoning, missed alternatives, unexamined assumptions |
+| **awareness** (via epistemic-calibration) | Am I wrong about something? | Retry loops, overconfidence, version errors, manipulation |
+| **critical-thinking** (via `critical-thinking`) | Am I right for the right reasons? | Bad reasoning, missed alternatives, unexamined assumptions |
 
 Each catches what the others miss. The triad composes: don't fabricate → detect errors → challenge conclusions.
 

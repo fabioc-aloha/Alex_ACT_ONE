@@ -48,7 +48,7 @@ test('creative-writing is discoverable without taking over copy editing', () => 
     const text = read(skill.path);
     assert.match(text, /point of view.*tense/is);
     assert.match(text, /verbatim/);
-    assert.match(text, /\]\(\.\.\/humanizer\/SKILL\.md\)/);
+    assert.match(text, /\bHumanizer\b/);
     assert.match(text, /does not authorize (?:publication|publishing)/i);
 });
 
@@ -80,7 +80,7 @@ test('one generated inventory derives source counts from the manifest and server
         ['Skills', manifest.assets.skills.length],
         ['Prompts / command aliases', manifest.assets.prompts.length],
         ['Resident instructions', manifest.assets.instructions.length],
-        ['MCP servers', Object.keys(plugin.mcpServers).length],
+        ['MCP servers', Object.keys(JSON.parse(read('mcp.json')).mcpServers).length],
     ]) {
         assert.ok(inventory.includes(`| ${label} | ${count} |`), label);
     }

@@ -87,7 +87,7 @@ signal.
 
 ## Related
 
-- [browser-tools skill](../../browser-tools/SKILL.md) — Playwright / browser automation specifics (uses the deferred-tool discipline this skill owns)
+- `browser-tools` skill — Playwright / browser automation specifics (uses the deferred-tool discipline this skill owns)
 - `skill-review` / `skill-creator` (Alex ACT Steward, not shipped in Core) — the frontmatter description discipline this skill guards against being stripped
 
 ## Would Revise If

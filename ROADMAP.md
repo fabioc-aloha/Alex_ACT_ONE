@@ -7,7 +7,7 @@ observable host evidence as access permits.
 Runtime upgrade recovery requires a
 design decision before implementation.
 
-Release version: `v0.10.0`. Native installation and activation are separate
+Release version: `v0.11.0`. Native installation and activation are separate
 from release verification. This roadmap tracks pending work, not an instruction
 to reopen completed repairs or change existing installations automatically. See
 [installation sources](docs/install.md#installation-sources) for the distinction.

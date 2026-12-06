@@ -1,6 +1,6 @@
 # Verification environments and release gates
 
-Release version: `0.10.0`. Use the
+Release version: `0.11.0`. Use the
 [0.10.0 verification record](verification/0.10.0-candidate.md) for scoped
 release evidence, and the [0.9.7 archive](../archive/verification/release-0.9.7/README.md)
 for the previous release's results.

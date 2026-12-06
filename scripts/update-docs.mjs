@@ -110,6 +110,8 @@ export function validateInstructionRoles(root = ROOT) {
 export function generateSections(root = ROOT) {
     const manifest = JSON.parse(read(root, 'manifest.json'));
     const plugin = JSON.parse(read(root, 'plugin.json'));
+    let mcp = { mcpServers: plugin.mcpServers || {} };
+    try { mcp = JSON.parse(read(root, 'mcp.json')); } catch { /* legacy packages carry servers in plugin.json */ }
     const skills = assets(root, manifest, 'skills');
     const prompts = assets(root, manifest, 'prompts');
     const instructions = assets(root, manifest, 'instructions');
@@ -147,7 +149,7 @@ export function generateSections(root = ROOT) {
         `| Skills | ${skills.length} | Loaded on demand from the plugin |`,
         `| Prompts / command aliases | ${prompts.length} | Thin user-invoked entrypoints; availability depends on host |`,
         `| Resident instructions | ${instructions.length} | Preview-first profile activation; execution detail stays in skills |`,
-        `| MCP servers | ${Object.keys(plugin.mcpServers).length} | Registered from plugin metadata where supported |`,
+        `| MCP servers | ${Object.keys(mcp.mcpServers).length} | Registered from plugin metadata where supported |`,
     ].join('\n');
     return { INVENTORY: inventory, 'SKILL TABLE': skillTable, 'PROMPT TABLE': promptTable, 'INSTRUCTION TABLE': instructionTable };
 }

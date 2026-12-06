@@ -23,11 +23,11 @@ output or grant permission to write files.
 
 Read `flint://agent-skill` or call `get_flint_skill({ "skill": "chart" })`.
 For reader behavior, chart-state updates, or linked views, load and follow
-[flint-interactions](../flint-interactions/SKILL.md) and its selected native
+`flint-interactions` and its selected native
 `interaction` or `board` skill/resource. Use `list_chart_types`, `list_interaction_presets`, and
 `list_themes` to verify actual capabilities before promising them. Report an
 unavailable resource/tool instead of inventing grammar. If the Flint runtime or
-its host connection blocks the requested chart, load [Setup Dependencies](../setup-dependencies/SKILL.md#when-another-skill-is-blocked).
+its host connection blocks the requested chart, load Setup Dependencies.
 Installing a server does not make an unsupported App UI available.
 
 Use the bundled [Flint Showcase](resources/flint-showcase.html) and
@@ -42,7 +42,7 @@ installed grammar before using them. For chart selection, load only the relevant
 ## Step 0: Frame the analytical question
 
 When the user has not supplied a complete spec, load
-[chart-big-idea](../chart-big-idea/SKILL.md). Reuse an existing Chart Brief and
+`chart-big-idea`. Reuse an existing Chart Brief and
 explicit treatment rather than asking the same questions again. A diagnostic
 chart or a small style iteration can use the owner's fast path.
 
@@ -77,13 +77,13 @@ identifier join and visible attribution; see the
 
 ## Step 3: Theme, interaction, and presentation
 
-For custom themes, load [flint-theme](../flint-theme/SKILL.md) and its
+For custom themes, load `flint-theme` and its
 version-matched grammar. In the exposed three-backend MCP workflow, ThemeSpec
 applies to Vega-Lite; do not claim ECharts/Chart.js parity. The library's
 additional backends are separate from the MCP backend enum.
 
 When the request or exploratory session calls for behavior/state/linking, load
-and follow [flint-interactions](../flint-interactions/SKILL.md) to choose the
+and follow `flint-interactions` to choose the
 smallest compatible workflow and define gesture/reset acceptance. It owns
 `interaction_spec` versus `updates` versus linking decisions; this skill keeps
 the base chart/data/display contract. Static-only requests do not acquire
@@ -116,7 +116,7 @@ interactions. Use `validate_board` before displaying a board.
 
 ## Step 5: Verify the output, not merely the spec
 
-Load and follow [render-verify](../render-verify/SKILL.md) after rendering,
+Load and follow `render-verify` after rendering,
 especially after a backend edit. Inspect console errors, marks, title/labels,
 units, data values, clipping, and the intended claim. A valid spec can still
 render the wrong story. Use native browser tools first, then the registered
@@ -124,14 +124,14 @@ fallback for unavailable scenarios; report any verification gap.
 
 For publication-specific formatting, load the
 [publication preset](references/publication-preset.md), and the applicable
-[print SVG](../print-svg-style-guide/SKILL.md) or
-[figure generator](../figure-generator/SKILL.md) contract.
+print SVG or
+figure generator contract.
 
 ## Runtime and project integration
 
 Use the plugin's direct Node launcher and reviewed exact pins. Never substitute
 an unpinned npx server, change npm registry/policy, or install dependencies
-silently. Missing state routes to [setup-dependencies](../setup-dependencies/SKILL.md).
+silently. Missing state routes to `setup-dependencies`.
 For requested application code, load `flint://app-skill` or call
 `get_flint_skill({ "skill": "app" })` if the installed server advertises it.
 Use that guide for mounting, reading state, applying updates, or linking charts

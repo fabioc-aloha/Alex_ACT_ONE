@@ -12,7 +12,7 @@ managers, prompts, agents, MCP servers, or hooks.
 ## Run The Assessment
 
 Resolve `<plugin-root>` to the installed ONE package, or the explicitly selected
-canonical checkout. The [bundled analyzer](../../scripts/assess-brain.cjs) is
+canonical checkout. The [bundled analyzer](./scripts/assess-brain.cjs) is
 relative to this skill's actual location, not the assessed project's working
 directory. Resolve the command to an absolute path before running it.
 
