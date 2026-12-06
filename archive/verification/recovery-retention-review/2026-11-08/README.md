@@ -291,7 +291,7 @@ Rows H001-H220 retain the archive manifest order; N rows are newly created files
 
 | ID | File | Recommendation | Why |
 | --- | --- | --- | --- |
-| N001 | [ARTIFACT-PERSISTENCE-FOR-ALEX-ACT-ONE.md](../../../../ARTIFACT-PERSISTENCE-FOR-ALEX-ACT-ONE.md) | ARCHIVE | Useful implementation proposal, but not executable enforcement. Move to the normal plan/design location, retain its acceptance criteria, and reconcile stale rollout status. |
+| N001 | [ARTIFACT-PERSISTENCE-FOR-ALEX-ACT-ONE.md](../../../plans/ARTIFACT-PERSISTENCE-FOR-ALEX-ACT-ONE.md) | ARCHIVE | Useful implementation proposal, but not executable enforcement. Move to the normal plan/design location, retain its acceptance criteria, and reconcile stale rollout status. |
 | N002 | [docs/verification/development-recovery/2026-11-08/README.md](../../development-recovery/2026-11-08/README.md) | ARCHIVE | Human navigation and limits for the cross-repository recovery. Belongs to maintainer operations history, not every adopter runtime. |
 | N003 | [docs/verification/development-recovery/2026-11-08/results.json](../../development-recovery/2026-11-08/results.json) | ARCHIVE | Per-repository copy/exclusion custody counts; keep with the cross-repository recovery report, not as a plugin capability. |
 | N004 | [docs/verification/development-recovery/2026-11-08/sync-results.json](../../development-recovery/2026-11-08/sync-results.json) | ARCHIVE | Exact source synchronization snapshot and policy-PR results. Historical maintainer record; not current fleet state or a standing telemetry ledger. |

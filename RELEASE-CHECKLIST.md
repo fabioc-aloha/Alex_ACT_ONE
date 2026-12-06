@@ -38,6 +38,11 @@ records this release-specific manual-install exception. Native installation
 and activation are not claimed. The source, runtime, package, and browser
 gates still apply.
 
+For `0.11.0`, the owner directed the release on 2026-12-06 and will test
+after publication, the same manual-install exception as `0.10.0`. The
+[verification record](docs/verification/0.11.0-candidate.md) records the
+gate evidence. Native installation and activation are not claimed.
+
 ## Candidate packaging boundary
 
 When a release proposes lean distribution, use the

@@ -189,7 +189,7 @@ Sunset or revise this skill if any of the following fires:
 
 ## Related
 
-- [`/alex-act-one setup-enterprise`](../../prompts/setup-enterprise.prompt.md) — namespaced slash-command entry point
+- `/alex-act-one setup-enterprise` — namespaced slash-command entry point
 
 - Steward's user-brain inventory § 184 — source spec for this block
 

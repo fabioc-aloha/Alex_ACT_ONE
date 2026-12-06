@@ -22,7 +22,7 @@ picture.
 say it is done.
 
 For project deliverables, apply the
-[shared storage contract](../proactive-awareness/references/project-artifact-storage.md):
+shared storage contract (in the `proactive-awareness` skill's references):
 inspect the final repository copy and its resources, not only a temporary
 preview or MCP display. Preserve required supporting sources and report blocked
 delivery explicitly. This check grants no relocation or publication authority.
@@ -52,7 +52,7 @@ longest; a shorter general catalog follows it.
   failures below come from layer, scale, or layout interaction.
 - When requested interaction behavior or state changes: if gesture and reset
   acceptance is not already defined, load and follow
-  [flint-interactions](../flint-interactions/SKILL.md). Otherwise apply the
+  `flint-interactions`. Otherwise apply the
   existing acceptance; do not reload that owner. This skill owns visual/data
   checks, not a second interaction procedure; a valid spec, screenshot, or
   accepted display call does not prove behavior.
@@ -142,7 +142,7 @@ Steps 1 through 3 assume a rendered artifact that a browser can open. An ASCII
 chart has no such artifact: the text in the code fence is both the source and
 the render, so there is nothing to screenshot and no console to read.
 
-For ASCII, substitute [`ascii-chart`](../ascii-chart/SKILL.md) Module 5, the
+For ASCII, substitute `ascii-chart` Module 5, the
 alignment QA loop. It covers the same ground for a character grid: validate
 every line against the width constant, verify borders and padding by counting
 characters rather than eyeballing them, and re-check after each fix. That is
@@ -163,7 +163,7 @@ job the host already does.**
    page snapshot _to you_, use it. Discover current capabilities rather than
    assuming a product-wide browser matrix. Local-file access, child-frame input,
    console access, and downloads are distinct, host-dependent capabilities.
-   Follow [browser-tools](../browser-tools/SKILL.md) when input times out or
+   Follow `browser-tools` when input times out or
    reaches an iframe without reaching its chart; diagnose before changing the
    artifact or switching tools.
 
@@ -353,9 +353,9 @@ verified.
 first; if it provides the capabilities the task needs, you do not need this
 server. Check the actual capability inventory in Step 1: a host with a browser
 may still block `file://` or lack child-frame input. Use the reviewed browser
-fallback pin in [setup-dependencies](../setup-dependencies/SKILL.md#mcp-servers).
+fallback pin in `setup-dependencies`.
 
-If the selected fallback runtime is missing or unusable, load [Setup Dependencies](../setup-dependencies/SKILL.md#when-another-skill-is-blocked).
+If the selected fallback runtime is missing or unusable, load Setup Dependencies.
 Its `--check-updates` mode audits the registry's `latest` tag; a prerelease tag
 is not a stable update. A newer stable version still requires a browser
 compatibility pass before the source pin changes.
@@ -387,7 +387,7 @@ the host's for ordinary web pages, this one for `file://` artifacts.
 
 The example uses VS Code's `.vscode/mcp.json` `servers` format. Prefer the
 plugin's own registration where the client supports it. For Scout use the
-[registration guide](../setup-dependencies/SKILL.md#registering-the-servers-with-microsoft-scout).
+registration guide.
 For any manual configuration, confirm the active client's file, server-map
 key, and launcher path. Merge additively without overwriting other servers.
 
@@ -467,13 +467,13 @@ path inside that folder. Verified 2026-07-25: a bare filename leaked into
 
 ## Related skills
 
-- [`chart-big-idea`](../chart-big-idea/SKILL.md) — Step 0.5 earn-a-figure gate + Step 4.5 focus discipline. Framing side of the same discipline.
-- [`chart-vocabulary`](../chart-vocabulary/SKILL.md) — Module 2 CSAR evaluation loop asks *did the AI pick the right chart family*. This skill's Prose-coupling check asks *did the render match the message*. Both fire on an AI-generated chart; different failure modes.
-- [`flint-chart`](../flint-chart/SKILL.md) — spec authoring and delivery. For print output, see the [publication preset](../flint-chart/references/publication-preset.md) and verify the rendered artifact.
-- [`print-svg-style-guide`](../print-svg-style-guide/SKILL.md) — the visual grammar the shipped SVG obeys. The failure-catalog entries in this skill fire when that grammar is violated.
-- [`figure-generator`](../figure-generator/SKILL.md) — where the "fix in the generator, never in the SVG" rule for the SVG XML invalid catalog entry lives.
-- [`corpus-qa-sweep`](../corpus-qa-sweep/SKILL.md) — the corpus-scale companion. That skill sweeps every item against machine-checkable invariants and triages the flags; this one judges a single artifact against the failure catalog. Sweep to find candidates, then verify one.
-- [`annotate-screenshot`](../annotate-screenshot/SKILL.md) — inherits Step 2's open-and-read discipline for a different output. Where this skill judges whether a render says what it should, that one marks the answer onto the image, and its own failures (a badge covering the feature it points at, a clipped caption) are only visible by rendering and looking.
+- `chart-big-idea` — Step 0.5 earn-a-figure gate + Step 4.5 focus discipline. Framing side of the same discipline.
+- `chart-vocabulary` — Module 2 CSAR evaluation loop asks *did the AI pick the right chart family*. This skill's Prose-coupling check asks *did the render match the message*. Both fire on an AI-generated chart; different failure modes.
+- `flint-chart` — spec authoring and delivery. For print output, see the publication preset and verify the rendered artifact.
+- `print-svg-style-guide` — the visual grammar the shipped SVG obeys. The failure-catalog entries in this skill fire when that grammar is violated.
+- `figure-generator` — where the "fix in the generator, never in the SVG" rule for the SVG XML invalid catalog entry lives.
+- `corpus-qa-sweep` — the corpus-scale companion. That skill sweeps every item against machine-checkable invariants and triages the flags; this one judges a single artifact against the failure catalog. Sweep to find candidates, then verify one.
+- `annotate-screenshot` — inherits Step 2's open-and-read discipline for a different output. Where this skill judges whether a render says what it should, that one marks the answer onto the image, and its own failures (a badge covering the feature it points at, a clipped caption) are only visible by rendering and looking.
 
 ## Would Revise If
 

@@ -268,7 +268,7 @@ evidence of native delivery or host enforcement.
   subagents, ignored deliverables, and explicit external destinations.
 - If stronger enforcement is approved, implement the bounded ledger/checker
   and host adapters from the
-  [persistence guide](ARTIFACT-PERSISTENCE-FOR-ALEX-ACT-ONE.md).
+  [persistence guide](archive/plans/ARTIFACT-PERSISTENCE-FOR-ALEX-ACT-ONE.md).
   First prove supported hook schemas, invocation, and blocking decisions with
   harmless fixtures. Name arbitrary-write and unavailable-host gaps.
 - Keep repository storage, frozen recovery integrity, remote backup, installed
