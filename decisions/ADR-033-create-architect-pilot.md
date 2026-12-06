@@ -25,11 +25,11 @@ Implementation evidence is recorded separately after the checks run.
 - `C:\Development\Alex_ACT_ONE_Architect` does not exist, checked on
   2026-10-19 before proposing the scaffold.
 - Steward's only working-tree addition before this proposal is the
-  [adoption assessment](../docs/evaluations/arch-pursuit-internal-project-adoption.md).
+  [adoption assessment](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/docs/evaluations/arch-pursuit-internal-project-adoption.md).
   It currently contains the project evaluation, proposed model, and pilot plan.
 - [ADR-001](ADR-001-scope-and-inheritance.md),
-  [duties](../operations/duties.md), [AGENTS](../AGENTS.md), and the
-  [instruction floor](../.github/copilot-instructions.md) do not yet establish
+  [duties](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/operations/duties.md), [AGENTS](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/AGENTS.md), and the
+  [instruction floor](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/.github/copilot-instructions.md) do not yet establish
   Architect maintenance as a Steward responsibility.
 - The trusted installed ONE analyzer assessed Steward before this proposal:
   no findings, with identical before/after hashes and

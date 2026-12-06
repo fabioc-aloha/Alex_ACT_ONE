@@ -45,7 +45,7 @@ are a defect class, not a feature.
 ## What is not lost
 
 The transfer-completeness question this script existed to answer is closed: see
-[TODO.md](../TODO.md). The 59-skill count was cross-verified against the
+[TODO.md](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/TODO.md). The 59-skill count was cross-verified against the
 constellation union during the transfer itself. Nothing ongoing depends on the
 constellation as a live spec, and nothing will be added there for ONE to catch
 up on, per ADR-001.

@@ -190,7 +190,7 @@ be verified against the committed remote blobs.
 
 The upstream merge is recorded in `8ec843c1122d1e737098a357c7d9670e13195d8a`.
 The approved archival copies are now present in the
-[historical archive](../operations/archive/constellation-local-only-2026-09-13/README.md).
+[historical archive](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/operations/archive/constellation-local-only-2026-09-13/README.md).
 
 Verification established:
 

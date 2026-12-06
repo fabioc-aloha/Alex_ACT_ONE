@@ -38,9 +38,9 @@ copy below; it grants no sibling-write, installation or publication authority.
   The earlier session conclusion that direct installation was not deprecated
   was incorrect: accepted syntax and help examples do not override the
   install-time warning. No removal date was established.
-- ONE's [current architecture](../../Alex_ACT_ONE/README.md#native-first-skill-optimization),
-  [testing reference](../../Alex_ACT_ONE/docs/testing.md), and
-  [scenario evidence](../../Alex_ACT_ONE/docs/verification/README.md)
+- ONE's [current architecture](../README.md#native-first-skill-optimization),
+  [testing reference](../docs/testing.md), and
+  [scenario evidence](../docs/verification/README.md)
   own product detail. Current uncommitted scenario records describe scoped
   VS Code observations, blocked CLI execution, and unrun Scout/app cases;
   Steward must not promote those records to fresh independent verification.

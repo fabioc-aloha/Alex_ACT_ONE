@@ -23,20 +23,20 @@ Mall, marketplace, and installation checks remain separate operations.
 
 ## Evidence and Prior Work
 
-- At proposal time, [the backlog](../TODO.md) and [handoff](../HANDOFF.md)
+- At proposal time, [the backlog](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/TODO.md) and [handoff](../HANDOFF.md)
   selected secret-free CI as the next approval decision, not an already
   authorized implementation.
-- [The assessment](../CHANGELOG.md) records no tracked CI configuration and
+- [The assessment](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/CHANGELOG.md) records no tracked CI configuration and
   no GitHub workflows or runs at `b919b84`. This is historical evidence, not
   a new remote-state check.
-- [The package scripts](../package.json) define `qa` as structural QA,
+- [The package scripts](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/package.json) define `qa` as structural QA,
   semantic QA, then tests. Live ONE and coherence checks are separate commands.
   The package declares no dependencies, so this workflow needs no install step.
 - Before implementation,
-  [the coherence guidance](../.github/skills/coherence-audit/SKILL.md) stated
+  [the coherence guidance](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/.github/skills/coherence-audit/SKILL.md) stated
   that this repository shipped no CI workflow. Adding one required replacing
   that statement and preserving the live-audit boundary.
-- [The older semantic harness](../scripts/test/test-brain-semantic-qa.cjs)
+- [The older semantic harness](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/scripts/test/test-brain-semantic-qa.cjs)
   mutates repository files in place and restores them in `finally` blocks.
   Disposable checkouts contain that risk; they do not repair the harness.
 - Existing local changes to HANDOFF, TODO, and CHANGELOG predate this proposal.
@@ -177,7 +177,7 @@ the delivery authorization below.
 ### Implementation Evidence
 
 The approved scope was implemented locally on 2026-09-18. The workflow is
-[Steward Local QA](../.github/workflows/qa.yml). It has both approved runners,
+[Steward Local QA](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/.github/workflows/qa.yml). It has both approved runners,
 Node.js 24, a ten-minute job timeout, independent matrix results, read-only
 contents permission, no automatic package caching, and no persisted checkout
 credentials. Its final tracked-file check runs after a successful checkout

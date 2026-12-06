@@ -8,7 +8,7 @@
 
 The canonical ACT framework: the manifesto, the ten tenets, the claims registry,
 the failure-modes taxonomy, and the cheat sheets. Duty 1 in
-[operations/duties.md](../operations/duties.md).
+[operations/duties.md](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/operations/duties.md).
 
 This is the *why*. The always-on instructions that operationalize it are the
 *how* and *when*, and they ship in `Alex_ACT_ONE` rather than living here.
@@ -29,7 +29,7 @@ This is the *why*. The always-on instructions that operationalize it are the
 Framework edits are constitutional. A bad rename in an instruction file is
 annoying; a bad tenet edit rewrites the discipline. Changes require a proposal,
 explicit approval, a full ACT pass, and a row in
-[brain-qa-changelog.md](../operations/ledgers/brain-qa-changelog.md).
+[brain-qa-changelog.md](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/operations/ledgers/brain-qa-changelog.md).
 
 [CURATION-RULES.md](CURATION-RULES.md) holds the full protocol.
 
@@ -38,4 +38,4 @@ explicit approval, a full ACT pass, and a row in
 Alex ACT ONE ships the runtime that applies this framework. The framework does
 not depend on how it is packaged, which is why it transferred intact when the
 six-plugin constellation was frozen. See
-[ADR-001](../decisions/ADR-001-scope-and-inheritance.md).
+[ADR-001](../../decisions/ADR-001-scope-and-inheritance.md).

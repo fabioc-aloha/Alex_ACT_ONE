@@ -220,8 +220,8 @@ Acceptance: `npm run qa`, task-link resolution, and file diagnostics.
 Implemented locally on 2026-09-18 after explicit approval of the scope and
 validation amendment. No release or installed-plugin update was performed.
 Evidence is in the
-[session record](../.github/episodic/meditation-2026-09-18-continuity-cleanup.md)
-and [curation log](../operations/ledgers/curation-log.md).
+[session record](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/.github/episodic/meditation-2026-09-18-continuity-cleanup.md)
+and [curation log](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/operations/ledgers/curation-log.md).
 
 No reduction pass was performed. Character counts, normalized to LF:
 

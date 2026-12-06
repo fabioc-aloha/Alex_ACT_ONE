@@ -7,6 +7,10 @@ ADR-001 to ADR-038 were copied from Alex_ACT_ONE_Steward on 2026-12-06, when
 Steward was retired and this repository became the decision home
 ([ADR-039](ADR-039-retire-steward.md)). Steward is archived on GitHub and
 keeps the frozen originals as provenance. New records are written here.
+Relative links inside the copied records that pointed at Steward-only files
+were rewritten to the archived Steward URLs at migration, and links to files
+copied here were repointed to their new locations; record texts are
+otherwise unchanged.
 
 ## Register
 

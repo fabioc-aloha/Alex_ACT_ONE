@@ -15,7 +15,7 @@ Steward is the sole editorial authority for it.
 The framework does not depend on how it is packaged, which is why it transferred
 intact when the six-plugin constellation was frozen. The predecessor repository
 remains the record for that architecture and holds the lineage that preceded this
-one. See [ADR-001](../decisions/ADR-001-scope-and-inheritance.md).
+one. See [ADR-001](../../decisions/ADR-001-scope-and-inheritance.md).
 
 ## Governance
 
@@ -27,7 +27,7 @@ Framework edits follow a proposal-first protocol.
 | 2. **Write a change proposal** to `decisions/act-framework-YYYY-MM-DD[-NN].md` | ONE Steward | The proposal lists every file, the diagnosis, and the change before any edit. A full ACT pass is mandatory: framework changes are high stakes |
 | 3. **Wait for approval** | Fabio Correa | No edits without an explicit approval, full or per item |
 | 4. Apply approved changes | ONE Steward | ACT pass markers in the commit body, `qa:brain` and `qa:semantic` clean |
-| 5. Append to [brain-qa-changelog.md](../operations/ledgers/brain-qa-changelog.md) | ONE Steward | One row per shipped change, citing the proposal |
+| 5. Append to [brain-qa-changelog.md](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/operations/ledgers/brain-qa-changelog.md) | ONE Steward | One row per shipped change, citing the proposal |
 | 6. Update `CLAIMS-REGISTRY.md` if a load-bearing claim changed | ONE Steward | Same commit as the source change |
 | 7. Publish release communication if adopters can see the change | The owning repository's release notes | Framework changes that alter how adopters reason must be announced |
 
@@ -87,5 +87,5 @@ This protocol is wrong if:
    Registry drift breaks Tenet X, which requires the discipline to apply to itself
 
 Mitigation: track each in
-[brain-qa-changelog.md](../operations/ledgers/brain-qa-changelog.md), tagged
+[brain-qa-changelog.md](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward/blob/main/operations/ledgers/brain-qa-changelog.md), tagged
 `[ACT-CURATION]`.
