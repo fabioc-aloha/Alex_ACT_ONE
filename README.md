@@ -100,7 +100,7 @@ more files on disk and a longer first sync than a single-purpose plugin.
 
 ## Flint charts and interaction demos
 
-Release `0.10.0` and its demos pin `flint-chart-mcp@1.1.1` and `flint-chart@1.1.1`.
+The current demos pin `flint-chart-mcp@1.1.1` and `flint-chart@1.1.1`.
 The previous `0.9.7` package retains its exact `1.0.1` pair. Keep those
 runtimes separate. Flint supplies the version-matched chart, theme, interaction,
 board, and application guidance; ONE supplies framing, consent, and verification.
@@ -164,8 +164,8 @@ checking, by reading the content rather than measuring the repository around it.
 
 It reads the artifact the way your agent will — as instructions that run with your
 tools, your files, and your credentials — and looks for directives aimed at the
-agent, exfiltration paths, destructive defaults, and unpinned installs. Roughly
-one skill in five ships actual scripts, so it reads those too, and checks what
+agent, exfiltration paths, destructive defaults, and unpinned installs. About
+half the skills ship actual scripts, so it reads those too, and checks what
 they do against what the description says they do. It resolves which copy you
 have when several stores carry the same name, verifies the checkable specifics
 against registries and SDK documentation, follows every reference, weighs what
@@ -277,12 +277,10 @@ the plugin or activating instructions, run from the installed package root:
 ```
 
 Add `-VerifyOnly` to check existing tools, or `-Apply` only after approving the
-plan. This mode ships in `0.10.0`. For older packages or a single missing tool,
-follow the installed skill's guidance.
+plan. For a single missing tool, follow the installed skill's guidance.
 For registry or MCP setup issues, see the
 [Setup Dependencies reference](skills/setup-dependencies/SKILL.md#mcp-servers).
-The current source helper checks for cached Playwright Chromium before using
-Edge on Windows. This change is not in the published `0.10.0` package.
+The helper checks for cached Playwright Chromium before using Edge on Windows.
 For a renderer that needs a compatible existing browser, rerun verification
 with `-BrowserExecutablePath` and the browser's absolute path.
 
