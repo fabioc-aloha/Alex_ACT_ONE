@@ -3,6 +3,18 @@
 Completed-change history lives here; pending work remains in [ROADMAP.md](ROADMAP.md).
 An Unreleased entry does not imply publication, installation, or activation.
 
+## Unreleased
+
+- 2026-12-12: Added `install-and-check.sh`, a POSIX twin of the
+  PowerShell setup helper for Linux and macOS, on the
+  `freddy/linux-macos-setup` branch (owner-directed). It mirrors the
+  report-first / `--apply` / `--verify-only` / `--dependencies-only`
+  contract, ships in the package file list, and is covered by
+  `tests/install-and-check-sh.test.mjs` on Linux. Deliberate platform
+  differences: no sudo, no automatic Pandoc or Python installation,
+  Pillow only into the selected existing Python, and browser selection
+  that never assumes Edge. macOS is designed-for, not yet verified.
+
 ## 0.12.0 - 2026-12-12
 
 Release route: `v0.12.0:package/alex-act-one`. The owner directed this
