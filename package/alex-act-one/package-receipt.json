@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "release-payload",
   "declaredPluginVersion": "0.12.0",
-  "sourceCommit": "e3ca2986323510da8ce5356643c527299eb32392",
+  "sourceCommit": "3d15fb6eeb8291212b2ef76daec30b9269840b3f",
   "sourceHasUncommittedChanges": false,
   "files": [
     {
@@ -1429,17 +1429,17 @@
     },
     {
       "path": "skills/flint-chart/resources/flint-experimental.html",
-      "sourceSha256": "37b94919477d75972262ddac5c95a5523d49f8c2ca5ccc58a51d87b83a11f379",
-      "sourceContentSha256": "37b94919477d75972262ddac5c95a5523d49f8c2ca5ccc58a51d87b83a11f379",
-      "sha256": "37b94919477d75972262ddac5c95a5523d49f8c2ca5ccc58a51d87b83a11f379",
+      "sourceSha256": "5f59707de53b7174568bfaaddca46700b2fbb4654f424343fb4e151bedbdcafe",
+      "sourceContentSha256": "5f59707de53b7174568bfaaddca46700b2fbb4654f424343fb4e151bedbdcafe",
+      "sha256": "5f59707de53b7174568bfaaddca46700b2fbb4654f424343fb4e151bedbdcafe",
       "bytes": 5435240,
       "edits": []
     },
     {
       "path": "skills/flint-chart/resources/flint-showcase.html",
-      "sourceSha256": "d0ee9868921dd22328401028dcbc601b069d36513248a58fe8b2e29ca8262580",
-      "sourceContentSha256": "d0ee9868921dd22328401028dcbc601b069d36513248a58fe8b2e29ca8262580",
-      "sha256": "d0ee9868921dd22328401028dcbc601b069d36513248a58fe8b2e29ca8262580",
+      "sourceSha256": "48b74bdf01bd0c21708a6da6741bb3f62d65c2f8e724c1aa81875afe08ad57af",
+      "sourceContentSha256": "48b74bdf01bd0c21708a6da6741bb3f62d65c2f8e724c1aa81875afe08ad57af",
+      "sha256": "48b74bdf01bd0c21708a6da6741bb3f62d65c2f8e724c1aa81875afe08ad57af",
       "bytes": 6491928,
       "edits": []
     },
