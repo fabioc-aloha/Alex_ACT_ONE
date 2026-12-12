@@ -283,10 +283,16 @@ explicitly unverified. The recovery checker does not certify future writes.
 **Priority:** urgent follow-up after the Windows-focused `0.10.0` release.
 This does not block `0.10.0` or waive any of its existing release gates.
 
-**Status:** macOS installation, activation, and optional tool setup are not
-verified. The current [setup helper](install-and-check.ps1) requires PowerShell
-and can install missing Pandoc automatically only on Windows. This entry
-does not authorize implementation or a native install.
+**Status:** the owner authorized implementation on 2026-12-12. A POSIX
+[setup helper](install-and-check.sh) now mirrors the PowerShell helper's
+contract on the `freddy/linux-macos-setup` branch: report first,
+`--apply` only with explicit approval, Mall-only catalog refresh,
+bootstrap conflict preservation, no sudo, and no silent Homebrew, Python,
+or Pandoc installation. It is verified on Linux (dedicated tests in
+`tests/install-and-check-sh.test.mjs`, plus the existing Ubuntu CI lanes
+for the runtime). macOS installation, activation, and optional tool
+setup remain unverified until the same script is exercised on a Mac;
+no macOS support claim is made yet.
 
 **Next actions:**
 

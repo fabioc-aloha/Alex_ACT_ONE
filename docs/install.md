@@ -5,8 +5,9 @@ For the step-by-step first install, follow
 order. This page is the reference behind it: installation sources, host
 support, what each step does, optional tools, and reinstall scripts.
 
-Release version: `0.12.0`. macOS setup is not yet verified; the PowerShell
-setup helper is for the Windows release path.
+Release version: `0.12.0`. The PowerShell setup helper covers the Windows
+release path; the POSIX helper (`install-and-check.sh`) mirrors it on Linux
+(verified) and macOS (same script, not yet verified on a Mac).
 
 ## Installation sources
 
@@ -111,3 +112,19 @@ script reference: the full installer (installation, activation, and
 dependency setup in one deliberate pass), reinstall and verification, and
 dependency-only preview modes. None of it is needed for ordinary skill
 use.
+
+#### On Linux and macOS
+
+Run `./install-and-check.sh` from a checkout, or from an installed package
+for `--dependencies-only`. It mirrors the PowerShell helper's modes and
+consent boundary: report first, `--apply` only after approval,
+`--verify-only` for strict checks, and only the Alex Mall catalog is
+registered or refreshed. Platform differences are deliberate: it never
+uses sudo, never installs Pandoc or Python (it prints the manual step,
+using an existing Homebrew on macOS or the distribution package manager
+on Linux), installs Pillow only into the Python you select, and selects a
+browser that is actually installed (cached Playwright Chromium, then
+system Chrome/Chromium/Edge) instead of assuming Edge. Linux behavior is
+verified by `tests/install-and-check-sh.test.mjs` and by the Ubuntu CI
+lanes; macOS runs the same script and remains unverified until it is
+exercised on a Mac.

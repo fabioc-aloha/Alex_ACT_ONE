@@ -21,9 +21,10 @@ assembly, publication, and installation evidence separate.
   Flint HTML demonstrations.
 - The locked demonstration runtime inputs and the explicitly documented
   standalone Rich Email regression test.
-- Plugin metadata, license, the unified root setup helper, and a package-specific
+- Plugin metadata, license, the unified root setup helpers, and a package-specific
   scope notice in the README/testing guide. Source candidates use
-  `install-and-check.ps1`; older frozen payloads retain their original helpers.
+  `install-and-check.ps1` on Windows and `install-and-check.sh` on
+  Linux/macOS; older frozen payloads retain their original helpers.
 
 ## Excluded
 
