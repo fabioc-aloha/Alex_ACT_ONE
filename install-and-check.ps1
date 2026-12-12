@@ -23,7 +23,7 @@ without refreshing a catalog, installing/updating the plugin, or bootstrapping.
 .EXAMPLE
 .\install-and-check.ps1 -DependenciesOnly
 #>
-[CmdletBinding()]
+[CmdletBinding(PositionalBinding = $false)]
 param(
     [switch]$Apply,
     [switch]$VerifyOnly,
@@ -40,12 +40,22 @@ param(
     [string]$MarketplaceSource = 'fabioc-aloha/Alex_Skill_Mall',
     [string]$CopilotHome = $(if (-not [string]::IsNullOrWhiteSpace($env:COPILOT_HOME)) { $env:COPILOT_HOME } else { Join-Path $HOME '.copilot' }),
     [string]$CopilotCommand = 'copilot',
-    [string]$NodeCommand = 'node'
+    [string]$NodeCommand = 'node',
+    [Parameter(ValueFromRemainingArguments = $true)]
+    [ValidateSet('--Apply', '--VerifyOnly', '--DependenciesOnly')]
+    [string[]]$ModeArguments
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $setupParameters = $PSBoundParameters
+foreach ($modeArgument in $ModeArguments) {
+    switch ($modeArgument) {
+        '--Apply' { $Apply = $true }
+        '--VerifyOnly' { $VerifyOnly = $true }
+        '--DependenciesOnly' { $DependenciesOnly = $true }
+    }
+}
 
 function Assert-SetupConfiguration {
     if ($Apply -and $VerifyOnly) { throw '-Apply and -VerifyOnly are separate operations.' }

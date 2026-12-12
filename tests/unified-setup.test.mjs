@@ -23,6 +23,54 @@ test('one public root setup script replaces the two obsolete names and is packag
 });
 
 for (const shell of process.platform === 'win32' ? ['pwsh', 'powershell'] : ['pwsh']) {
+    for (const mode of ['Apply', 'VerifyOnly', 'DependenciesOnly']) {
+        test(`${shell}: double-hyphen ${mode} binds the intended mode switch`, t => {
+            const fixture = mkdtempSync(join(root, '.test-unified-options-'));
+            t.after(() => rmSync(fixture, { recursive: true, force: true }));
+            const wrapper = join(fixture, 'wrapper.ps1');
+            writeFileSync(wrapper, `
+param([string]$Script)
+. $Script --${mode}
+@{apply=[bool]$Apply;verifyOnly=[bool]$VerifyOnly;dependenciesOnly=[bool]$DependenciesOnly;tarballPrefix=$RegistryTarballPrefix} |
+    ConvertTo-Json -Compress
+`, 'utf8');
+            const result = runPowerShell(shell, wrapper, { Script: script }, { root: fixture });
+            assert.equal(result.status, 0, result.stdout + result.stderr);
+            assert.deepEqual(JSON.parse(result.stdout), {
+                apply: mode === 'Apply', verifyOnly: mode === 'VerifyOnly',
+                dependenciesOnly: mode === 'DependenciesOnly', tarballPrefix: '',
+            });
+        });
+    }
+    for (const argument of ['--Aplpy', '-Aplpy', 'https://example.invalid/']) {
+        test(`${shell}: unexpected argument ${argument} fails during parameter binding`, t => {
+            const fixture = mkdtempSync(join(root, '.test-unified-options-'));
+            t.after(() => rmSync(fixture, { recursive: true, force: true }));
+            const wrapper = join(fixture, 'wrapper.ps1');
+            writeFileSync(wrapper, `
+param([string]$Script)
+. $Script '${argument}'
+`, 'utf8');
+            const result = runPowerShell(shell, wrapper, { Script: script }, { root: fixture });
+            assert.notEqual(result.status, 0);
+            assert.match(result.stderr, /parameter cannot be found|cannot validate argument/i);
+        });
+    }
+    test(`${shell}: double-hyphen conflicting modes fail before any plugin operation`, t => {
+        const fixture = mkdtempSync(join(root, '.test-unified-options-'));
+        t.after(() => rmSync(fixture, { recursive: true, force: true }));
+        const wrapper = join(fixture, 'wrapper.ps1');
+        writeFileSync(wrapper, `
+param([string]$Script,[string]$CopilotCommand)
+& $Script --Apply --VerifyOnly -CopilotCommand $CopilotCommand
+`, 'utf8');
+        const result = runPowerShell(shell, wrapper, {
+            Script: script, CopilotCommand: join(fixture, 'must-not-run'),
+        }, { root: fixture });
+        assert.notEqual(result.status, 0);
+        assert.match(result.stderr, /separate operations/);
+        assert.doesNotMatch(result.stderr, /Required command is unavailable/);
+    });
     for (const mode of ['Report', 'Apply', 'VerifyOnly']) {
         test(`${shell}: dependency-only ${mode} uses the packaged owner without plugin setup`, t => {
             const fixture = mkdtempSync(join(root, '.test-dependency-only-'));
