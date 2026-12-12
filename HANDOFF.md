@@ -17,16 +17,18 @@
   improvements; implementation is not approved. The next decision is
   [optimization scope](ROADMAP.md#review-cross-domain-optimization-scope).
   No skills, installed state or frozen release payloads changed in this review.
-- Release `0.12.0` was published to GitHub and Alex Mall at
-  `v0.12.0:package/alex-act-one` on 2026-12-12, directed by the owner.
-  It adds the Copilot-only `solve-before-escalate` skill and its
-  always-on instruction. The user will test installation and
+- Release `0.12.1` was published to GitHub and Alex Mall at
+  `v0.12.1:package/alex-act-one` on 2026-12-12, directed by the owner.
+  It adds the POSIX setup helper `install-and-check.sh` (PR #14), so
+  unified setup works on Linux (verified) and macOS (same script, not
+  yet verified on a Mac). The user will test installation and
   activation afterward, the same manual-install exception recorded
-  for `0.11.0`. The
-  [verification record](docs/verification/0.12.0-candidate.md) separates
-  automated checks from native install evidence. The previous release,
-  `0.11.0`, was published 2026-12-06 at `v0.11.0:package/alex-act-one`.
-  macOS support is pending.
+  for `0.12.0`. The
+  [verification record](docs/verification/0.12.1-candidate.md)
+  separates automated checks from native install evidence. The
+  previous release, `0.12.0`, was published 2026-12-12 at
+  `v0.12.0:package/alex-act-one`; it added the Copilot-only
+  `solve-before-escalate` skill and its always-on instruction.
 - The previous release is
   [0.9.7](https://github.com/fabioc-aloha/Alex_ACT_ONE/releases/tag/v0.9.7),
   frozen at `32db8b9752e501a5ef4287327fa9f30fe9d53224`. The full same-commit
