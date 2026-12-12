@@ -47,6 +47,9 @@ test('lane selection covers every test file and explicitly records platform excl
     assert.ok(windows.files.some(file => file.endsWith('tool-shims.test.cjs')));
     assert.ok(!linux.files.some(file => file.endsWith('tool-shims.test.cjs')));
     assert.ok(linux.excluded.some(item => item.file.endsWith('tool-shims.test.cjs') && /Windows/i.test(item.reason)));
+    assert.ok(linux.files.some(file => file.endsWith('install-and-check-sh.test.mjs')));
+    assert.ok(!windows.files.some(file => file.endsWith('install-and-check-sh.test.mjs')));
+    assert.ok(windows.excluded.some(item => item.file.endsWith('install-and-check-sh.test.mjs') && /POSIX/i.test(item.reason)));
     for (const file of ['installed-runtime.test.mjs', 'flint-runtime.test.mjs', 'conversion-runtime.test.cjs']) {
         assert.ok(integration.files.some(path => path.endsWith(file)));
         assert.ok(!windows.files.some(path => path.endsWith(file)));

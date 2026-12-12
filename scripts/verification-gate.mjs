@@ -20,6 +20,8 @@ export function laneSelection(root, lane, platform = process.platform) {
             excluded.push({ file, reason: RUNTIME_TESTS.has(name) ? 'Provisioned integration lane' : 'Structural lane' });
         } else if (name === 'tool-shims.test.cjs' && platform !== 'win32') {
             excluded.push({ file, reason: 'Actual Windows npm shim layouts are exercised on Windows' });
+        } else if (name === 'install-and-check-sh.test.mjs' && platform === 'win32') {
+            excluded.push({ file, reason: 'POSIX shell setup helper is exercised on Linux and macOS' });
         } else files.push(file);
     }
     if (!files.length) throw new Error(`Empty ${lane} lane`);
