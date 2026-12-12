@@ -8,7 +8,7 @@ lastReviewed: 2026-05-05
 
 ## Select the scope and mode
 
-Review is read-only: do not modify input files or fix findings without a separate implementation request. State the actual diff/files reviewed and evidence limits. Prefer native review facilities when available; direct review is appropriate for a small evidence set. Do not require delegation, fixed models, or three parallel agents.
+Review is read-only: do not modify input files or fix findings without a separate implementation request. When a review is one step of a fix task the user approved, findings route into implementation in the same turn; the read-only rule governs review-only requests. State the actual diff/files reviewed and evidence limits. Prefer native review facilities when available; direct review is appropriate for a small evidence set. Do not require delegation, fixed models, or three parallel agents.
 
 | Mode | Load only what is needed |
 | --- | --- |

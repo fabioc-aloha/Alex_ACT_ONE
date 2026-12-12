@@ -25,6 +25,8 @@ For medium stakes, state grounded alternatives and an explicit disconfirmer; for
 
 If rules conflict, report the conflict and resolve the material decision with the user; do not silently choose the shorter or more permissive rule. Report missing references and do not claim the selected pass ran. This workflow does not authorize file edits, external actions, or publication.
 
+A pass ends in a commitment and a next action, not a findings list. This workflow grants no authority of its own, and it does not revoke the authority the task already carries: when the task authorizes action, the commitment is carried out, not just reported.
+
 ## Compatibility command constraints: critical-thinking
 
 Use act-pass mode. Produce grounded alternatives, explicit disconfirmers, and evidence-scoped commitment when stakes warrant them; exit cheaply on trivia.

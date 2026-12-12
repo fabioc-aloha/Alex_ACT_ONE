@@ -5,6 +5,20 @@ An Unreleased entry does not imply publication, installation, or activation.
 
 ## Unreleased
 
+- 2026-12-12: Added `solve-before-escalate` (skill + always-on instruction):
+  solution-first ownership with a three-attempt budget before escalation, a
+  no-bare-problem escalation format (Problem / Tried / Status / Ask), and a
+  plain, evidence-cited pushback rule. Chartered on ACT Tenet VI (reversible
+  decisions deserve speed). Companion amendments keep the brake family from
+  working against it: critical-thinking passes now end in a commitment and a
+  next action; problem-framing-audit stops for a user decision only when a
+  reframe changes scope, cost, or the deliverable; the adversarial-review,
+  risk-analysis, deep-review, and problem-framing-audit aliases proceed with
+  a noted limitation when their owner mode is unavailable and the task does
+  not depend on it; systematic-debugging cross-references the shared
+  three-attempt budget; code-review routes findings into implementation in
+  the same turn when the review is part of an approved fix task.
+
 ## 0.11.0 - 2026-12-06
 
 Release route: `v0.11.0:package/alex-act-one`. The owner directed this

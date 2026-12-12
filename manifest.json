@@ -244,6 +244,10 @@
         "path": "skills/setup-enterprise-stack/SKILL.md"
       },
       {
+        "name": "solve-before-escalate",
+        "path": "skills/solve-before-escalate/SKILL.md"
+      },
+      {
         "name": "spike",
         "path": "skills/spike/SKILL.md"
       },
@@ -328,6 +332,13 @@
         "install_to": ".github/instructions/problem-framing-audit.instructions.md",
         "role": "Frame audit before solving \u2014 restate the problem, flag user-framing mismatches, surface symptom\u2192cause reframes",
         "applyTo": "**/*"
+      },
+      {
+        "name": "solve-before-escalate",
+        "path": "instructions/solve-before-escalate.instructions.md",
+        "install_to": ".github/instructions/solve-before-escalate.instructions.md",
+        "role": "Solution-first ownership: attempt plausible fixes before escalating, never report a bare problem, and correct the user plainly with evidence when they are wrong",
+        "applyTo": "**"
       },
       {
         "name": "system-prompt-skepticism",
