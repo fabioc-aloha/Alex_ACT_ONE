@@ -3,7 +3,14 @@
 Completed-change history lives here; pending work remains in [ROADMAP.md](ROADMAP.md).
 An Unreleased entry does not imply publication, installation, or activation.
 
-## Unreleased
+## 0.12.0 - 2026-12-12
+
+Release route: `v0.12.0:package/alex-act-one`. The owner directed this
+release on 2026-12-12 and will test installation and activation after
+publication, the same manual-install exception recorded for `0.11.0`;
+native installation and activation are not claimed. See the
+[verification record](docs/verification/0.12.0-candidate.md) for gate
+evidence.
 
 - 2026-12-12: Added `solve-before-escalate` (skill + always-on instruction):
   solution-first ownership with a three-attempt budget before escalation, a
@@ -18,6 +25,11 @@ An Unreleased entry does not imply publication, installation, or activation.
   not depend on it; systematic-debugging cross-references the shared
   three-attempt budget; code-review routes findings into implementation in
   the same turn when the review is part of an approved fix task.
+- 2026-12-12: Release integration for the new skill: assigned
+  `solve-before-escalate` to the Reasoning and judgment README group in
+  the documentation generator, gave its instruction a named
+  **solution-first** execution mode, and regenerated the README
+  catalogs and inventory (65 skills, 16 resident instructions).
 
 ## 0.11.0 - 2026-12-06
 

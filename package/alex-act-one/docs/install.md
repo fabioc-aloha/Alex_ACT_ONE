@@ -5,7 +5,7 @@ For the step-by-step first install, follow
 order. This page is the reference behind it: installation sources, host
 support, what each step does, optional tools, and reinstall scripts.
 
-Release version: `0.11.0`. macOS setup is not yet verified; the PowerShell
+Release version: `0.12.0`. macOS setup is not yet verified; the PowerShell
 setup helper is for the Windows release path.
 
 ## Installation sources

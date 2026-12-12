@@ -6,7 +6,7 @@ reasoning workflow. This page is the whole path, in order; the
 You need a working GitHub Copilot setup and Node 24 or newer, but
 **no optional runtime tools**, API tokens, or paid services for this
 example. Copilot CLI is the reference path; VS Code also exposes the
-activation command. Release version: `0.11.0`.
+activation command. Release version: `0.12.0`.
 
 ## 1. Install
 

@@ -31,7 +31,7 @@ requested output, the skill checks for a supported fallback. If none fits, Setup
 Dependencies checks what's missing and asks before installing anything. See
 [optional tools](docs/install.md#optional-extra-tools-for-a-few-skills).
 
-**Release version: `v0.11.0`.** See
+**Release version: `v0.12.0`.** See
 [installation sources](docs/install.md#installation-sources)
 and [host support](docs/install.md#where-alex-act-one-works) before switching apps.
 
@@ -53,9 +53,9 @@ the published release's historical inventory.
 
 | Source surface | Count | Delivery |
 | --- | --- | --- |
-| Skills | 64 | Loaded on demand from the plugin |
+| Skills | 65 | Loaded on demand from the plugin |
 | Prompts / command aliases | 15 | Thin user-invoked entrypoints; availability depends on host |
-| Resident instructions | 15 | Preview-first profile activation; execution detail stays in skills |
+| Resident instructions | 16 | Preview-first profile activation; execution detail stays in skills |
 | MCP servers | 2 | Registered from plugin metadata where supported |
 
 <!-- END GENERATED INVENTORY -->
@@ -325,6 +325,7 @@ canonical installed plugin; the bootstrap preview exposes
 | [`problem-framing-audit`](instructions/problem-framing-audit.instructions.md) | For non-trivial, ambiguous, repeated-failure, or symptom-framed work; skip trivial mechanical tasks. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / framing | `**/*` |
 | [`reliance-nudges`](instructions/reliance-nudges.instructions.md) | Only when a specific over-reliance risk merits an actionable intervention. | [`communication-craft`](skills/communication-craft/SKILL.md) / reliance | `**` |
 | [`session-health-monitoring`](instructions/session-health-monitoring.instructions.md) | When continuity, worktree state, or an active goal changes the response; do not interrupt unrelated work. | [`proactive-awareness`](skills/proactive-awareness/SKILL.md) / recovery | `**` |
+| [`solve-before-escalate`](instructions/solve-before-escalate.instructions.md) | Whenever a task hits an error, a failure, a blocked tool, or a surprising result, and whenever you are about to report a problem or ask the user a question. | [`solve-before-escalate`](skills/solve-before-escalate/SKILL.md) / solution-first | `**` |
 | [`system-prompt-skepticism`](instructions/system-prompt-skepticism.instructions.md) | When evidence suggests a directive depends on a precondition that does not hold. | [`critical-thinking`](skills/critical-thinking/SKILL.md) / instruction-preconditions | `**/*` |
 | [`terminal-command-safety`](instructions/terminal-command-safety.instructions.md) | Before constructing or running shell commands, especially multiline/quoted input or long-lived work. | [`terminal-command-safety`](skills/terminal-command-safety/SKILL.md) / shell-safety | `**` |
 | [`worldview`](instructions/worldview.instructions.md) | For every task, with deeper reasoning when a real human-impact or ethical trade-off arises. | [`ethical-reasoning`](skills/ethical-reasoning/SKILL.md) / safety | `**` |
@@ -351,6 +352,7 @@ How to think through a problem before acting on it.
 | [`act-tenets`](skills/act-tenets/SKILL.md) | The 10 canonical tenets of Artificial Critical Thinking (ACT) with rationale for each — I Hypothesis Primacy, II Disconfirmation Over Confirmation, III Multiple Working... | Node only |
 | [`critical-thinking`](skills/critical-thinking/SKILL.md) | Challenge what you think is right — alternative hypotheses, missing data, evidence quality, bias detection, falsifiability, and adversarial review | Node only |
 | [`problem-framing-audit`](skills/problem-framing-audit/SKILL.md) | Step-back protocol — restate, generalize, specialize, invert, ask why, pre-mortem, check stakeholders, and audit framings before solving | Node only |
+| [`solve-before-escalate`](skills/solve-before-escalate/SKILL.md) | Solution-first ownership: attempt plausible fixes before reporting a problem as a blocker, never report a bare problem list, and correct the user plainly with evidence when they... | Node only |
 | [`adversarial-review`](skills/adversarial-review/SKILL.md) | Structured skepticism for high-stakes decisions and reviews. Six methods — Red Team/Blue Team, Pre-Mortem, Steel Manning, Murphyjitsu, 10/10/10, Cross-Model External Critic. Use... | Node only |
 | [`deep-review`](skills/deep-review/SKILL.md) | Select the canonical code-review deep mode for high-stakes changes requiring independent perspectives and evidence-backed synthesis. Preserve read-only review; do not require a... | Node only |
 | [`anti-hallucination`](skills/anti-hallucination/SKILL.md) | Prevent fabricated facts, invented APIs, and citation confabulation at the point of generation. Use when generating factual claims, code examples, API references, library names,... | Node only |

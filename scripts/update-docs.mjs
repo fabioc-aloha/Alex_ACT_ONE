@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const GROUPS = [
     ['Reasoning and judgment', 'How to think through a problem before acting on it.',
-        ['act-tenets', 'critical-thinking', 'problem-framing-audit', 'adversarial-review', 'deep-review',
+        ['act-tenets', 'critical-thinking', 'problem-framing-audit', 'solve-before-escalate', 'adversarial-review', 'deep-review',
             'anti-hallucination', 'risk-analysis', 'ethical-reasoning', 'mutation-testing']],
     ['Engineering', 'Writing and changing code that survives review.',
         ['code-review', 'security-and-hardening', 'test-driven-development', 'systematic-debugging', 'git-workflow', 'plan', 'spike']],

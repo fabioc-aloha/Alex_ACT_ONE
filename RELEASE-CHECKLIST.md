@@ -43,6 +43,12 @@ after publication, the same manual-install exception as `0.10.0`. The
 [verification record](docs/verification/0.11.0-candidate.md) records the
 gate evidence. Native installation and activation are not claimed.
 
+For `0.12.0`, the owner directed the release on 2026-12-12 and approved
+running the repository build scripts for it. He will test after
+publication, the same manual-install exception as `0.11.0`. The
+[verification record](docs/verification/0.12.0-candidate.md) records the
+gate evidence. Native installation and activation are not claimed.
+
 ## Candidate packaging boundary
 
 When a release proposes lean distribution, use the

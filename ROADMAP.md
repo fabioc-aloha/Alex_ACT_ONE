@@ -1,13 +1,13 @@
 # Roadmap
 
-Updated 2026-11-25. This is the product backlog for maintaining and shipping
+Updated 2026-12-12. This is the product backlog for maintaining and shipping
 Alex ACT ONE, not a history of incidents or an adopter-fleet work queue.
 Optimization scope approval is pending; R8 remains open for
 observable host evidence as access permits.
 Runtime upgrade recovery requires a
 design decision before implementation.
 
-Release version: `v0.11.0`. Native installation and activation are separate
+Release version: `v0.12.0`. Native installation and activation are separate
 from release verification. This roadmap tracks pending work, not an instruction
 to reopen completed repairs or change existing installations automatically. See
 [installation sources](docs/install.md#installation-sources) for the distinction.
