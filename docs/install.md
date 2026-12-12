@@ -5,7 +5,7 @@ For the step-by-step first install, follow
 order. This page is the reference behind it: installation sources, host
 support, what each step does, optional tools, and reinstall scripts.
 
-Release version: `0.12.0`. The PowerShell setup helper covers the Windows
+Release version: `0.12.1`. The PowerShell setup helper covers the Windows
 release path; the POSIX helper (`install-and-check.sh`) mirrors it on Linux
 (verified) and macOS (same script, not yet verified on a Mac).
 

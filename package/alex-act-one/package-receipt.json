@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "status": "release-payload",
-  "declaredPluginVersion": "0.12.0",
-  "sourceCommit": "3d15fb6eeb8291212b2ef76daec30b9269840b3f",
-  "sourceHasUncommittedChanges": false,
+  "declaredPluginVersion": "0.12.1",
+  "sourceCommit": "e3da9639ad6f27a74c74f464cf229fbcda8903b1",
+  "sourceHasUncommittedChanges": true,
   "files": [
     {
       "path": "LICENSE",
@@ -15,10 +15,10 @@
     },
     {
       "path": "README.md",
-      "sourceSha256": "a17db7f3cba7c4f851717b1c44b0869cb61866675ece6c239e210edccd45e7d7",
-      "sourceContentSha256": "a17db7f3cba7c4f851717b1c44b0869cb61866675ece6c239e210edccd45e7d7",
-      "sha256": "6f61aaf650c49e4dcb1157982d40c0d5ceb8a435995bfad9e78d089590e34ae4",
-      "bytes": 41999,
+      "sourceSha256": "95e47289487cd631d53bd04f52ffdd9b85043329a84a8c2220fd74e2e628b0f0",
+      "sourceContentSha256": "95e47289487cd631d53bd04f52ffdd9b85043329a84a8c2220fd74e2e628b0f0",
+      "sha256": "ace1ed31c416ccdd6c319fd0224ef0e606826634402ad1527398df98a0e8ab8e",
+      "bytes": 42641,
       "edits": [
         "unshipped-maintainer-links-routed-to-source-repository",
         "candidate-package-scope-notice"
@@ -50,9 +50,9 @@
     },
     {
       "path": "docs/README.md",
-      "sourceSha256": "4803f141fb517bc9004e13350c00e559d2802f7f3f1abcbc4973147f4910de47",
-      "sourceContentSha256": "4803f141fb517bc9004e13350c00e559d2802f7f3f1abcbc4973147f4910de47",
-      "sha256": "b686e81b9e6109be6a9b5f96429511a01cd5ff2281dac08b5f7c042b2940ed62",
+      "sourceSha256": "af360801b316ed641c35a43373b4c609c53e7343b745f379507f9be406cab5a2",
+      "sourceContentSha256": "af360801b316ed641c35a43373b4c609c53e7343b745f379507f9be406cab5a2",
+      "sha256": "f93e1cb749b4ddb266dbc129ff477a5ec2ee30b49b252342192aea91093ec27e",
       "bytes": 1940,
       "edits": [
         "unshipped-maintainer-links-routed-to-source-repository"
@@ -60,18 +60,18 @@
     },
     {
       "path": "docs/getting-started.md",
-      "sourceSha256": "5c61c399bb6eba1612e5552b219007f07292c8cc5625f3599e9576486d20f15b",
-      "sourceContentSha256": "5c61c399bb6eba1612e5552b219007f07292c8cc5625f3599e9576486d20f15b",
-      "sha256": "5c61c399bb6eba1612e5552b219007f07292c8cc5625f3599e9576486d20f15b",
+      "sourceSha256": "bfe22942797176701f218889136b1b4feb816f71f4c6e2c1e7a288fc76bf9a63",
+      "sourceContentSha256": "bfe22942797176701f218889136b1b4feb816f71f4c6e2c1e7a288fc76bf9a63",
+      "sha256": "bfe22942797176701f218889136b1b4feb816f71f4c6e2c1e7a288fc76bf9a63",
       "bytes": 4604,
       "edits": []
     },
     {
       "path": "docs/install.md",
-      "sourceSha256": "8dfa294cff46f8894019974d61c2dc7fe4253a9c285ab97b6c3ec302c78a04aa",
-      "sourceContentSha256": "8dfa294cff46f8894019974d61c2dc7fe4253a9c285ab97b6c3ec302c78a04aa",
-      "sha256": "8dfa294cff46f8894019974d61c2dc7fe4253a9c285ab97b6c3ec302c78a04aa",
-      "bytes": 5467,
+      "sourceSha256": "fbb382990d3aa5a14fb787e65ab825a4b715f1f5c5d91b3843f5eadd10255969",
+      "sourceContentSha256": "fbb382990d3aa5a14fb787e65ab825a4b715f1f5c5d91b3843f5eadd10255969",
+      "sha256": "fbb382990d3aa5a14fb787e65ab825a4b715f1f5c5d91b3843f5eadd10255969",
+      "bytes": 6454,
       "edits": []
     },
     {
@@ -86,19 +86,19 @@
     },
     {
       "path": "docs/package.md",
-      "sourceSha256": "8dc42d8c30d39db64077910a9d1ae9015f8211729305c104ee31b7fe1d38c6e6",
-      "sourceContentSha256": "8dc42d8c30d39db64077910a9d1ae9015f8211729305c104ee31b7fe1d38c6e6",
-      "sha256": "35a8b9285e0587c51b70761fb901af04c7321b268435bea82576420d431775ad",
-      "bytes": 4565,
+      "sourceSha256": "ccfd94aee0b923a6202bb474d67d85f9ad103897a5c0468c72c15d86f782b561",
+      "sourceContentSha256": "ccfd94aee0b923a6202bb474d67d85f9ad103897a5c0468c72c15d86f782b561",
+      "sha256": "1a4145320e681fac8c862ec3e25caaf21f257c3c2eef120acfc270bd81da749f",
+      "bytes": 4621,
       "edits": [
         "unshipped-maintainer-links-routed-to-source-repository"
       ]
     },
     {
       "path": "docs/testing.md",
-      "sourceSha256": "57415604c1fc89795d7e287d7ac52cae76c2a545448d76207bb3896b0d6f3017",
-      "sourceContentSha256": "57415604c1fc89795d7e287d7ac52cae76c2a545448d76207bb3896b0d6f3017",
-      "sha256": "5bd2359db3d822b4a2b2ad53024a32494e5a4f87e2d21c28406d2c9df122a5ac",
+      "sourceSha256": "617e20ab50d3ca7af325834e02b18088011b7c43924daec1d16fe30d81fce91a",
+      "sourceContentSha256": "617e20ab50d3ca7af325834e02b18088011b7c43924daec1d16fe30d81fce91a",
+      "sha256": "18df60375662d1b3b7fc4eac55e838244bc1ba0f6c62940c8fc1b1f6c3a063f0",
       "bytes": 43046,
       "edits": [
         "unshipped-maintainer-links-routed-to-source-repository",
@@ -139,6 +139,14 @@
       "sourceContentSha256": "347c6eb73099cc7aafb8d1e153ba49c01ab4678b1988d16fa3e1481d7ef4a42e",
       "sha256": "347c6eb73099cc7aafb8d1e153ba49c01ab4678b1988d16fa3e1481d7ef4a42e",
       "bytes": 37098,
+      "edits": []
+    },
+    {
+      "path": "install-and-check.sh",
+      "sourceSha256": "ea0eb56eef1aeee9396d0325e5495b7089643e3186a77c077f7a5df82c329ab0",
+      "sourceContentSha256": "ea0eb56eef1aeee9396d0325e5495b7089643e3186a77c077f7a5df82c329ab0",
+      "sha256": "ea0eb56eef1aeee9396d0325e5495b7089643e3186a77c077f7a5df82c329ab0",
+      "bytes": 41157,
       "edits": []
     },
     {
@@ -399,9 +407,9 @@
     },
     {
       "path": "manifest.json",
-      "sourceSha256": "848b63855b3842b63e968be4d9de3d74d514f8feecb1f75860ea7000fc2e249a",
-      "sourceContentSha256": "848b63855b3842b63e968be4d9de3d74d514f8feecb1f75860ea7000fc2e249a",
-      "sha256": "848b63855b3842b63e968be4d9de3d74d514f8feecb1f75860ea7000fc2e249a",
+      "sourceSha256": "818132c130624ccb90c4a077d31c472c10666d599e118376a96cea38ed819ba5",
+      "sourceContentSha256": "818132c130624ccb90c4a077d31c472c10666d599e118376a96cea38ed819ba5",
+      "sha256": "818132c130624ccb90c4a077d31c472c10666d599e118376a96cea38ed819ba5",
       "bytes": 15130,
       "edits": []
     },
@@ -415,9 +423,9 @@
     },
     {
       "path": "plugin.json",
-      "sourceSha256": "921044c6473f22dbca726e78072f07d16e1117478165c5a0f8304a1489ef993a",
-      "sourceContentSha256": "921044c6473f22dbca726e78072f07d16e1117478165c5a0f8304a1489ef993a",
-      "sha256": "921044c6473f22dbca726e78072f07d16e1117478165c5a0f8304a1489ef993a",
+      "sourceSha256": "7f38fad4e2dd80b312568cfdccc81a28a104cede64f619a68816f2dd6e97a3b4",
+      "sourceContentSha256": "7f38fad4e2dd80b312568cfdccc81a28a104cede64f619a68816f2dd6e97a3b4",
+      "sha256": "7f38fad4e2dd80b312568cfdccc81a28a104cede64f619a68816f2dd6e97a3b4",
       "bytes": 1015,
       "edits": []
     },
@@ -1429,17 +1437,17 @@
     },
     {
       "path": "skills/flint-chart/resources/flint-experimental.html",
-      "sourceSha256": "5f59707de53b7174568bfaaddca46700b2fbb4654f424343fb4e151bedbdcafe",
-      "sourceContentSha256": "5f59707de53b7174568bfaaddca46700b2fbb4654f424343fb4e151bedbdcafe",
-      "sha256": "5f59707de53b7174568bfaaddca46700b2fbb4654f424343fb4e151bedbdcafe",
+      "sourceSha256": "411a06cc0125a15436236d77e6309e7b34c398c07117495160ca1bb8d2b1a1bc",
+      "sourceContentSha256": "411a06cc0125a15436236d77e6309e7b34c398c07117495160ca1bb8d2b1a1bc",
+      "sha256": "411a06cc0125a15436236d77e6309e7b34c398c07117495160ca1bb8d2b1a1bc",
       "bytes": 5435240,
       "edits": []
     },
     {
       "path": "skills/flint-chart/resources/flint-showcase.html",
-      "sourceSha256": "48b74bdf01bd0c21708a6da6741bb3f62d65c2f8e724c1aa81875afe08ad57af",
-      "sourceContentSha256": "48b74bdf01bd0c21708a6da6741bb3f62d65c2f8e724c1aa81875afe08ad57af",
-      "sha256": "48b74bdf01bd0c21708a6da6741bb3f62d65c2f8e724c1aa81875afe08ad57af",
+      "sourceSha256": "1e26c4aa7c4b75561f43cc2d07b71342956bddaf4fa7e853d38f7dd61e8bf8a9",
+      "sourceContentSha256": "1e26c4aa7c4b75561f43cc2d07b71342956bddaf4fa7e853d38f7dd61e8bf8a9",
+      "sha256": "1e26c4aa7c4b75561f43cc2d07b71342956bddaf4fa7e853d38f7dd61e8bf8a9",
       "bytes": 6491928,
       "edits": []
     },

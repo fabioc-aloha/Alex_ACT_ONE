@@ -31,7 +31,7 @@ requested output, the skill checks for a supported fallback. If none fits, Setup
 Dependencies checks what's missing and asks before installing anything. See
 [optional tools](docs/install.md#optional-extra-tools-for-a-few-skills).
 
-**Release version: `v0.12.0`.** See
+**Release version: `v0.12.1`.** See
 [installation sources](docs/install.md#installation-sources)
 and [host support](docs/install.md#where-alex-act-one-works) before switching apps.
 

@@ -3,7 +3,7 @@
 
 # Verification environments and release gates
 
-Release version: `0.12.0`. Use the
+Release version: `0.12.1`. Use the
 [0.10.0 verification record](https://github.com/fabioc-aloha/Alex_ACT_ONE) for scoped
 release evidence, and the [0.9.7 archive](https://github.com/fabioc-aloha/Alex_ACT_ONE)
 for the previous release's results.

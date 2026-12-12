@@ -3,17 +3,25 @@
 Completed-change history lives here; pending work remains in [ROADMAP.md](ROADMAP.md).
 An Unreleased entry does not imply publication, installation, or activation.
 
-## Unreleased
+## 0.12.1 - 2026-12-12
+
+Release route: `v0.12.1:package/alex-act-one`. The owner directed this
+release on 2026-12-12 (merge PR #14 and publish to the Mall) and will
+test installation and activation after publication, the same
+manual-install exception recorded for `0.12.0`; native installation
+and activation are not claimed. See the
+[verification record](docs/verification/0.12.1-candidate.md) for gate
+evidence.
 
 - 2026-12-12: Added `install-and-check.sh`, a POSIX twin of the
-  PowerShell setup helper for Linux and macOS, on the
-  `freddy/linux-macos-setup` branch (owner-directed). It mirrors the
-  report-first / `--apply` / `--verify-only` / `--dependencies-only`
-  contract, ships in the package file list, and is covered by
-  `tests/install-and-check-sh.test.mjs` on Linux. Deliberate platform
-  differences: no sudo, no automatic Pandoc or Python installation,
-  Pillow only into the selected existing Python, and browser selection
-  that never assumes Edge. macOS is designed-for, not yet verified.
+  PowerShell setup helper for Linux and macOS (PR #14, owner-directed).
+  It mirrors the report-first / `--apply` / `--verify-only` /
+  `--dependencies-only` contract, ships in the package file list, and
+  is covered by `tests/install-and-check-sh.test.mjs` on Linux.
+  Deliberate platform differences: no sudo, no automatic Pandoc or
+  Python installation, Pillow only into the selected existing Python,
+  and browser selection that never assumes Edge. macOS is
+  designed-for, not yet verified.
 
 ## 0.12.0 - 2026-12-12
 

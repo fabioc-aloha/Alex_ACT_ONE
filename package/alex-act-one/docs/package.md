@@ -7,8 +7,8 @@ documentation, not adopter-project recovery records or fleet operations.
 The [builder](https://github.com/fabioc-aloha/Alex_ACT_ONE) produces a reproducible
 candidate under `dist/alex-act-one/`. Release preparation uses the same
 allowlist to generate `package/alex-act-one/`, the source-subdirectory payload
-selected since `0.9.4`. Release version: `0.12.0`. The Mall route for this
-release is `v0.12.0:package/alex-act-one`. The
+selected since `0.9.4`. Release version: `0.12.1`. The Mall route for this
+release is `v0.12.1:package/alex-act-one`. The
 [verification record](https://github.com/fabioc-aloha/Alex_ACT_ONE) keeps package
 assembly, publication, and installation evidence separate.
 
@@ -21,9 +21,10 @@ assembly, publication, and installation evidence separate.
   Flint HTML demonstrations.
 - The locked demonstration runtime inputs and the explicitly documented
   standalone Rich Email regression test.
-- Plugin metadata, license, the unified root setup helper, and a package-specific
+- Plugin metadata, license, the unified root setup helpers, and a package-specific
   scope notice in the README/testing guide. Source candidates use
-  `install-and-check.ps1`; older frozen payloads retain their original helpers.
+  `install-and-check.ps1` on Windows and `install-and-check.sh` on
+  Linux/macOS; older frozen payloads retain their original helpers.
 
 ## Excluded
 

@@ -1,6 +1,6 @@
 # Documentation
 
-Release version: `0.12.0`. See the [release highlights](https://github.com/fabioc-aloha/Alex_ACT_ONE).
+Release version: `0.12.1`. See the [release highlights](https://github.com/fabioc-aloha/Alex_ACT_ONE).
 
 ## Use Alex ACT ONE
 
