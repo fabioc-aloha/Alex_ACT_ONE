@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "status": "release-payload",
   "declaredPluginVersion": "0.12.1",
-  "sourceCommit": "e3da9639ad6f27a74c74f464cf229fbcda8903b1",
-  "sourceHasUncommittedChanges": true,
+  "sourceCommit": "565b3a0ded76c732132f5cf5c26b372501114ab7",
+  "sourceHasUncommittedChanges": false,
   "files": [
     {
       "path": "LICENSE",
